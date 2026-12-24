@@ -1501,8 +1501,8 @@
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
             </div>
             <span class="badge badge--dark" style="margin-bottom:8px;">2. Satu Pintu</span>
-            <h4>Website + Auto UTM</h4>
-            <p>Semua pengunjung masuk ke Website. Sistem otomatis mencatat asal channel &amp; nama iklan (UTM) di belakang layar.</p>
+            <h4>Website + 5 Parameter UTM</h4>
+            <p>Semua pengunjung masuk lewat 1 pintu Website. Script otomatis menangkap <strong>5 UTM lengkap</strong> (<code>source, medium, campaign, term, content</code>).</p>
           </div>
 
           <div class="funnel-arrow">&rarr;</div>
@@ -1537,8 +1537,8 @@
           <div style="display:flex; align-items:center; gap:12px;">
             <span style="font-size:22px; color:var(--amber);">&#8634;</span>
             <div>
-              <strong style="font-family:var(--font-display); font-size:14.5px; color:#FFFFFF;">5. Loop Optimasi Berbasis Data (Closed-Loop)</strong>
-              <div style="font-size:13px; color:rgba(255,255,255,0.82);">Dari Google Sheets terlihat jelas: channel mana dengan <strong>Sales terbesar</strong>, <strong>Biaya per Lead termurah</strong>, serta <strong>Repeat Order &amp; Referral tertinggi</strong> &rarr; menjadi acuan mengalokasikan budget iklan bulan berikutnya.</div>
+              <strong style="font-family:var(--font-display); font-size:14.5px; color:#FFFFFF;">5. Loop Optimasi Budget Marketing Menyeluruh (Closed-Loop)</strong>
+              <div style="font-size:13px; color:rgba(255,255,255,0.82);">Dari data <strong>sales, repeat order, &amp; referral</strong> di Google Sheets, owner &amp; tim tahu persis <strong>strategi marketing mana</strong> (organik, konten, maupun iklan) yang paling menguntungkan untuk mengoptimalkan <strong>budget marketing secara keseluruhan</strong>.</div>
             </div>
           </div>
           <button type="button" class="cta-btn" data-goto-btn="12" style="padding:8px 15px; font-size:12.5px;">Coba Demo Interaktif &rarr;</button>
@@ -1582,7 +1582,7 @@
               <span class="badge badge--green">Qualified</span>
             </div>
             <div class="wa-phone-body">
-              <div class="wa-utm-tag" id="sim-utm">UTM: source=google | medium=cpc | campaign=kitchen_bandung</div>
+              <div class="wa-utm-tag" id="sim-utm">utm_source=google &middot; utm_medium=cpc &middot; utm_campaign=kitchen_bandung &middot; utm_term=kitchen_set_bandung &middot; utm_content=rsa_free_survei</div>
               <div class="wa-bubble" id="sim-wa">
                 "Halo Arra Interior, saya Rina Wijaya di Cibiru Bandung. Ingin konsultasi Kitchen Set 4m (estimasi ~12 Jt). Mohon info jadwal survei."
               </div>
@@ -1602,8 +1602,9 @@
                   <tr>
                     <th>Klien</th>
                     <th>Proyek &amp; Area</th>
-                    <th>Asal Channel (UTM)</th>
-                    <th>Status Funnel</th>
+                    <th>Source / Medium</th>
+                    <th>Term / Content (UTM)</th>
+                    <th>Status</th>
                     <th>Nilai / Est.</th>
                   </tr>
                 </thead>
@@ -1612,6 +1613,7 @@
                     <td><strong>Bapak Hendra</strong></td>
                     <td>Kitchen Set L (Antapani)</td>
                     <td><code>google / cpc</code></td>
+                    <td><code>kitchen_set_bdg / rsa_survei</code></td>
                     <td><span class="badge badge--green">Closing</span></td>
                     <td>Rp14,5 Jt</td>
                   </tr>
@@ -1619,16 +1621,17 @@
                     <td><strong>Kopi Senja</strong></td>
                     <td>Interior Kafe (Cihapit)</td>
                     <td><code>linkedin / organic</code></td>
-                    <td><span class="badge badge--green">Closing + Referral</span></td>
+                    <td><code>b2b_cafe / pdf_case_study</code></td>
+                    <td><span class="badge badge--green">Closing + Ref</span></td>
                     <td>Rp65 Jt</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding-top:10px; border-top:1px solid var(--border-dark);">
-              <div><small style="color:#FFD28A; font-family:var(--font-display); font-size:10.5px;">TERLINDUNGI</small><div style="font-size:12.5px; color:#FFFFFF;">Bebas chat iseng</div></div>
-              <div><small style="color:#FFD28A; font-family:var(--font-display); font-size:10.5px;">TRANSPARAN</small><div style="font-size:12.5px; color:#FFFFFF;">Tahu asal tiap omzet</div></div>
-              <div><small style="color:#FFD28A; font-family:var(--font-display); font-size:10.5px;">SCALABLE</small><div style="font-size:12.5px; color:#FFFFFF;">Fokus ke channel profit</div></div>
+              <div><small style="color:#FFD28A; font-family:var(--font-display); font-size:10.5px;">5 PARAMETER UTM</small><div style="font-size:12.5px; color:#FFFFFF;">Lacak sampai keyword &amp; kreatif</div></div>
+              <div><small style="color:#FFD28A; font-family:var(--font-display); font-size:10.5px;">TRANSPARAN</small><div style="font-size:12.5px; color:#FFFFFF;">Tahu asal tiap omzet &amp; repeat</div></div>
+              <div><small style="color:#FFD28A; font-family:var(--font-display); font-size:10.5px;">OPTIMASI BUDGET</small><div style="font-size:12.5px; color:#FFFFFF;">Fokus ke strategi paling profit</div></div>
             </div>
           </div>
         </div>
@@ -1933,42 +1936,42 @@
       });
       setPillar(0);
 
-      // Slide 13 Live Growth Simulator
+      // Slide 13 Live Growth Simulator (Complete 5 UTM Parameters)
       const scenarios = {
         google_ads: {
-          utm: 'UTM: source=google | medium=cpc | campaign=kitchen_bandung',
+          utm: 'utm_source=google · utm_medium=cpc · utm_campaign=kitchen_bandung · utm_term=kitchen_set_bandung · utm_content=rsa_free_survei',
           wa: '"Halo Arra Interior, saya Rina Wijaya di Cibiru Bandung. Ingin konsultasi Kitchen Set 4m (estimasi ~12 Jt). Mohon info jadwal survei."',
-          row: ['Rina Wijaya', 'Kitchen Set 4m (Cibiru)', 'google / cpc', 'Qualified Lead', 'Est. Rp12 Jt']
+          row: ['Rina Wijaya', 'Kitchen Set 4m (Cibiru)', 'google / cpc', 'kitchen_set_bdg / rsa_survei', 'Qualified', 'Est. Rp12 Jt']
         },
         meta_ads: {
-          utm: 'UTM: source=meta | medium=paid_video | campaign=workshop_18mm',
+          utm: 'utm_source=meta · utm_medium=paid_video · utm_campaign=bandung_timur · utm_term=wardrobe_custom · utm_content=vid_workshop_18mm',
           wa: '"Halo Arra Interior, saya Dimas di Cileunyi. Lihat video workshop Arra, mau konsultasi Wardrobe & Kamar Set (est. ~16 Jt)."',
-          row: ['Dimas Pratama', 'Wardrobe & Kamar (Cileunyi)', 'meta / paid_video', 'Qualified Lead', 'Est. Rp16 Jt']
+          row: ['Dimas Pratama', 'Wardrobe & Kamar (Cileunyi)', 'meta / paid_video', 'wardrobe_custom / vid_18mm', 'Qualified', 'Est. Rp16 Jt']
         },
         seo_blog: {
-          utm: 'UTM: source=google | medium=organic | campaign=seo_plywood_pvc',
+          utm: 'utm_source=google · utm_medium=organic · utm_campaign=seo_edukasi · utm_term=plywood_vs_pvc · utm_content=cta_artikel_dapur',
           wa: '"Halo Arra, saya Ibu Nadia di Dago. Habis baca artikel bahan kitchen set di website, ingin jadwalkan survei dapur rumah."',
-          row: ['Ibu Nadia', 'Kitchen Set PVC (Dago)', 'google / organic', 'Qualified Lead', 'Est. Rp22 Jt']
+          row: ['Ibu Nadia', 'Kitchen Set PVC (Dago)', 'google / organic', 'plywood_vs_pvc / cta_artikel', 'Qualified', 'Est. Rp22 Jt']
         },
         google_maps: {
-          utm: 'UTM: source=gbp | medium=local_maps | campaign=maps_cibiru',
+          utm: 'utm_source=gbp · utm_medium=local_maps · utm_campaign=local_seo · utm_term=interior_cibiru · utm_content=btn_website_maps',
           wa: '"Halo Arra Interior, saya Agung di Ujungberung. Dapat info dari Google Maps, ingin konsultasi Pantry & Backdrop TV."',
-          row: ['Pak Agung', 'Pantry & Backdrop (Ujungberung)', 'gbp / local_maps', 'Qualified Lead', 'Est. Rp15 Jt']
+          row: ['Pak Agung', 'Pantry & Backdrop (Ujungberung)', 'gbp / local_maps', 'interior_cibiru / btn_maps', 'Qualified', 'Est. Rp15 Jt']
         },
         instagram: {
-          utm: 'UTM: source=instagram | medium=reels_bio | campaign=reels_jatinangor',
+          utm: 'utm_source=instagram · utm_medium=organic_social · utm_campaign=reels_q1 · utm_term=furniture_jatinangor · utm_content=reels_room_tour_01',
           wa: '"Halo Arra, saya Siti di Jatinangor. Lihat Reels IG Arra, ingin tanya estimasi paket meja & lemari untuk 6 kamar kos."',
-          row: ['Siti Rahma', 'Furniture 6 Kamar (Jatinangor)', 'instagram / organic', 'Qualified Lead', 'Est. Rp38 Jt']
+          row: ['Siti Rahma', 'Furniture 6 Kamar (Jatinangor)', 'instagram / organic', 'jatinangor / reels_tour_01', 'Qualified', 'Est. Rp38 Jt']
         },
         linkedin: {
-          utm: 'UTM: source=linkedin | medium=case_study | campaign=b2b_office',
+          utm: 'utm_source=linkedin · utm_medium=organic_b2b · utm_campaign=commercial_bdg · utm_term=office_fitout · utm_content=pdf_case_study_02',
           wa: '"Halo tim Arra Interior, saya Andi dari PT Karya Digital Bandung. Tertarik diskusi fit-out ruang kerja & meeting room."',
-          row: ['Andi Kusuma', 'Office Fit-Out (Buah Batu)', 'linkedin / organic', 'Qualified Lead', 'Est. Rp45 Jt']
+          row: ['Andi Kusuma', 'Office Fit-Out (Buah Batu)', 'linkedin / organic', 'office_fitout / pdf_case_02', 'Qualified', 'Est. Rp45 Jt']
         },
         threads: {
-          utm: 'UTM: source=threads | medium=utas | campaign=checklist_dp',
+          utm: 'utm_source=threads · utm_medium=organic_social · utm_campaign=edukasi_budget · utm_term=lemari_bawah_tangga · utm_content=utas_checklist_dp',
           wa: '"Halo Arra, saya Fajar di Rancaekek. Baca utas Arra di Threads, mau tanya estimasi lemari bawah tangga custom."',
-          row: ['Fajar Nugroho', 'Lemari Bawah Tangga (Rancaekek)', 'threads / organic', 'Qualified Lead', 'Est. Rp9 Jt']
+          row: ['Fajar Nugroho', 'Lemari Bawah Tangga (Rancaekek)', 'threads / organic', 'bawah_tangga / utas_dp', 'Qualified', 'Est. Rp9 Jt']
         }
       };
 
@@ -2005,8 +2008,9 @@
           <td><strong>${sc.row[0]}</strong></td>
           <td>${sc.row[1]}</td>
           <td><code>${sc.row[2]}</code></td>
-          <td><span class="badge badge--amber">${sc.row[3]}</span></td>
-          <td>${sc.row[4]}</td>
+          <td><code>${sc.row[3]}</code></td>
+          <td><span class="badge badge--amber">${sc.row[4]}</span></td>
+          <td>${sc.row[5]}</td>
         `;
         crmBody.prepend(tr);
         while (crmBody.children.length > 4) crmBody.removeChild(crmBody.lastElementChild);
