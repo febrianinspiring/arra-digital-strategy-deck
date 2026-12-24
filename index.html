@@ -1,0 +1,2791 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strategi Digital Marketing Menyeluruh | Arra Interior Furniture</title>
+  <meta name="description" content="Presentasi strategi digital marketing menyeluruh untuk Arra Interior Furniture Bandung: Rebranding, Website, Organic Engine (Local SEO, SEO, Instagram, Content Repurposing), Paid Ads (Meta & Google Search), serta Growth Marketing Attribution.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1E2631;
+      --navy-deep: #151B24;
+      --slate: #414C56;
+      --text: #4F565E;
+      --muted: #6C7480;
+      --amber: #FFA72B;
+      --amber-soft: #FFF4E3;
+      --amber-dark: #C87600;
+      --bg: #FFFFFF;
+      --bg-alt: #F7F8FA;
+      --border: #E5E8EC;
+      --border-dark: rgba(255, 255, 255, 0.14);
+      --green: #18794E;
+      --green-bg: #EBF7F0;
+      --red: #B42318;
+      --red-bg: #FEF3F2;
+
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Schibsted Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--text);
+      background-color: var(--navy-deep);
+      overflow: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+    img { display: block; max-width: 100%; }
+
+    :focus-visible {
+      outline: 2px solid var(--amber);
+      outline-offset: 2px;
+    }
+
+    /* ========================================================================
+       DECK CHROME (Top Bar & Bottom Progress)
+       ======================================================================== */
+    .deck-chrome-top {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 58px;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 28px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+    }
+
+    body.is-dark-slide .deck-chrome-top {
+      background: rgba(21, 27, 36, 0.92);
+      border-bottom-color: var(--border-dark);
+      color: #FFFFFF;
+    }
+
+    .chrome-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .chrome-logo {
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+    }
+
+    .chrome-title {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+
+    body.is-dark-slide .chrome-title { color: #FFFFFF; }
+
+    .phase-pill {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      background: var(--amber-soft);
+      color: var(--amber-dark);
+      border-left: 3px solid var(--amber);
+      white-space: nowrap;
+    }
+
+    body.is-dark-slide .phase-pill {
+      background: rgba(255, 167, 43, 0.16);
+      color: #FFD28A;
+    }
+
+    .chrome-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .slide-counter {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-right: 6px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    body.is-dark-slide .slide-counter { color: rgba(255, 255, 255, 0.72); }
+
+    .chrome-btn {
+      height: 36px;
+      padding: 0 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--navy);
+      background: transparent;
+      border: 1px solid var(--border);
+      white-space: nowrap;
+      transition: border-color 0.25s ease, color 0.25s ease, background 0.25s ease;
+    }
+
+    .chrome-btn:hover {
+      border-color: var(--amber);
+      color: var(--navy);
+      background: var(--amber-soft);
+    }
+
+    body.is-dark-slide .chrome-btn {
+      color: #FFFFFF;
+      border-color: var(--border-dark);
+    }
+
+    body.is-dark-slide .chrome-btn:hover {
+      border-color: var(--amber);
+      background: rgba(255, 167, 43, 0.14);
+      color: #FFFFFF;
+    }
+
+    /* Bottom Navigation & Progress */
+    .deck-chrome-bottom {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 56px;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 28px;
+      background: rgba(255, 255, 255, 0.96);
+      border-top: 1px solid var(--border);
+      transition: background 0.3s ease, border-color 0.3s ease;
+    }
+
+    body.is-dark-slide .deck-chrome-bottom {
+      background: rgba(21, 27, 36, 0.94);
+      border-top-color: var(--border-dark);
+    }
+
+    .progress-track {
+      position: absolute;
+      top: -2px;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: rgba(140, 150, 165, 0.2);
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--amber);
+      width: 6.66%;
+      transition: width 0.35s var(--ease);
+    }
+
+    .nav-hint {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    body.is-dark-slide .nav-hint { color: rgba(255, 255, 255, 0.62); }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-btn {
+      height: 38px;
+      padding: 0 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      transition: all 0.25s ease;
+    }
+
+    .nav-btn:hover:not(:disabled) {
+      border-color: var(--navy);
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .nav-btn--primary {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .nav-btn--primary:hover:not(:disabled) {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: var(--navy);
+    }
+
+    body.is-dark-slide .nav-btn {
+      background: transparent;
+      border-color: var(--border-dark);
+      color: #FFFFFF;
+    }
+
+    body.is-dark-slide .nav-btn--primary {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: var(--navy);
+    }
+
+    .nav-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    /* ========================================================================
+       SLIDE STAGE
+       ======================================================================== */
+    .deck-stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      padding-top: 58px;
+      padding-bottom: 56px;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 58px 0 56px 0;
+      overflow-y: auto;
+      background: var(--bg);
+      color: var(--text);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(14px);
+      transition: opacity 0.38s var(--ease), transform 0.38s var(--ease), visibility 0.38s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .slide.is-active {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      z-index: 5;
+    }
+
+    .slide--dark {
+      background-color: var(--navy);
+      color: rgba(255, 255, 255, 0.84);
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 56px 56px;
+    }
+
+    .slide--alt {
+      background-color: var(--bg-alt);
+    }
+
+    .slide-inner {
+      width: 100%;
+      max-width: 1260px;
+      margin: auto;
+      padding: 22px 36px 26px;
+    }
+
+    /* Typography Helpers */
+    .eyebrow {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--amber-dark);
+      margin-bottom: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 18px;
+      height: 2px;
+      background: var(--amber);
+    }
+
+    .slide--dark .eyebrow { color: #FFD28A; }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      font-weight: 500;
+      color: var(--navy);
+      letter-spacing: -0.035em;
+    }
+
+    .slide--dark h1,
+    .slide--dark h2,
+    .slide--dark h3,
+    .slide--dark h4 {
+      color: #FFFFFF;
+    }
+
+    .slide-h1 {
+      font-size: clamp(36px, 4.8vw, 62px);
+      line-height: 1.08;
+      letter-spacing: -0.045em;
+    }
+
+    .slide-h2 {
+      font-size: clamp(26px, 3vw, 40px);
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .slide-sub {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 72ch;
+    }
+
+    .slide--dark .slide-sub { color: rgba(255, 255, 255, 0.74); }
+
+    .slide-header {
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+    }
+
+    .slide--dark .slide-header {
+      border-bottom-color: var(--border-dark);
+    }
+
+    /* Layout Grids */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .grid-asymm { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: start; }
+    .grid-asymm-rev { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 28px; align-items: start; }
+
+    /* Architectural Panels */
+    .panel {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 18px 20px;
+    }
+
+    .panel--tint {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      padding: 18px 20px;
+    }
+
+    .panel--dark {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-dark);
+      padding: 18px 20px;
+    }
+
+    .panel--accent {
+      border-top: 3px solid var(--amber);
+    }
+
+    .panel-title {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .slide--dark .panel-title { color: #FFFFFF; }
+
+    .metric-big {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 3.6vw, 48px);
+      font-weight: 500;
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+      color: var(--navy);
+    }
+
+    .slide--dark .metric-big { color: #FFFFFF; }
+    .metric-big span { color: var(--amber); }
+
+    .clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .clean-list li {
+      position: relative;
+      padding-left: 15px;
+      font-size: 14px;
+      line-height: 1.46;
+    }
+
+    .clean-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      background: var(--amber);
+    }
+
+    .tag {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      color: var(--slate);
+    }
+
+    .tag--green { background: var(--green-bg); border-color: #B4E2CA; color: var(--green); }
+    .tag--red { background: var(--red-bg); border-color: #FECDCA; color: var(--red); }
+    .tag--amber { background: var(--amber-soft); border-color: #FCD59A; color: var(--amber-dark); }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      text-align: left;
+    }
+
+    th {
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 11px 14px;
+    }
+
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text);
+    }
+
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #FAFBFD; }
+
+    /* Audit Screenshots (Clickable Lightbox) */
+    .shot-card {
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: zoom-in;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .shot-card:hover {
+      border-color: var(--amber);
+      transform: translateY(-2px);
+    }
+
+    .shot-media {
+      position: relative;
+      height: 170px;
+      background: var(--bg-alt);
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .shot-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .shot-media--contain img {
+      object-fit: contain;
+      padding: 14px;
+      background: #FFFFFF;
+    }
+
+    .shot-zoom-hint {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      background: rgba(30, 38, 49, 0.85);
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 7px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .shot-cap {
+      padding: 12px 14px;
+    }
+
+    .shot-cap strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 13.5px;
+      color: var(--navy);
+      margin-bottom: 3px;
+    }
+
+    .shot-cap span {
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.4;
+      display: block;
+    }
+
+    /* ========================================================================
+       SLIDE 1: COVER
+       ======================================================================== */
+    .cover-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 44px;
+      align-items: center;
+      min-height: calc(100vh - 200px);
+    }
+
+    .cover-photo {
+      position: relative;
+      height: 460px;
+      border: 1px solid var(--border-dark);
+      overflow: hidden;
+    }
+
+    .cover-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .cover-photo-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 18px 20px;
+      background: linear-gradient(180deg, transparent 0%, rgba(21, 27, 36, 0.92) 100%);
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .cover-meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 34px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .cover-meta small {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.56);
+      margin-bottom: 4px;
+    }
+
+    .cover-meta strong {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 22px;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 600;
+      background: var(--amber);
+      color: var(--navy);
+      border: none;
+      transition: background 0.25s ease, transform 0.2s ease;
+    }
+
+    .btn-cta:hover {
+      background: #FFB851;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      font-family: var(--font-display);
+      font-size: 13.5px;
+      font-weight: 600;
+      background: transparent;
+      color: var(--navy);
+      border: 1.5px solid var(--navy);
+      transition: all 0.25s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    /* ========================================================================
+       SLIDE 2: INTERACTIVE FUNNEL ARCHITECTURE
+       ======================================================================== */
+    .funnel-stage-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      position: relative;
+    }
+
+    .funnel-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy);
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      cursor: pointer;
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+      text-align: left;
+    }
+
+    .funnel-card:hover {
+      border-top-color: var(--amber);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(30, 38, 49, 0.08);
+    }
+
+    .funnel-step-num {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--amber-dark);
+    }
+
+    .funnel-jump {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--navy);
+      border-bottom: 1px solid var(--amber);
+      align-self: flex-start;
+      padding-bottom: 2px;
+    }
+
+    /* ========================================================================
+       SLIDE 4: BRAND SYSTEM SWATCHES
+       ======================================================================== */
+    .swatch-row {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .swatch {
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+    }
+
+    .swatch-color {
+      height: 54px;
+      width: 100%;
+    }
+
+    .swatch-info {
+      padding: 8px;
+      font-size: 11.5px;
+    }
+
+    .swatch-info strong {
+      display: block;
+      font-family: var(--font-display);
+      color: var(--navy);
+    }
+
+    /* ========================================================================
+       TABS (Keyword Explorer & Content Repurposing)
+       ======================================================================== */
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .tab-btn {
+      padding: 9px 15px;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 600;
+      background: #FFFFFF;
+      color: var(--slate);
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+
+    .tab-btn.is-active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .tab-panel { display: none; }
+    .tab-panel.is-active { display: block; }
+
+    /* ========================================================================
+       SLIDE 9: INTERACTIVE CONTENT REPURPOSING ENGINE
+       ======================================================================== */
+    .repurpose-hub {
+      display: grid;
+      grid-template-columns: 0.9fr 1.6fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .hub-core {
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-left: 4px solid var(--amber);
+    }
+
+    .hub-outputs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .output-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 16px 18px;
+      transition: border-color 0.25s ease;
+    }
+
+    .output-card:hover { border-color: var(--amber); }
+
+    .output-channel {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--amber-dark);
+      margin-bottom: 6px;
+    }
+
+    .output-title {
+      font-family: var(--font-display);
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 6px;
+      line-height: 1.35;
+    }
+
+    .output-note {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* ========================================================================
+       SLIDE 12: INTERACTIVE GROWTH MARKETING FLOW SIMULATOR
+       ======================================================================== */
+    .sim-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding: 14px 16px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-dark);
+    }
+
+    .sim-sources {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .src-pill {
+      padding: 7px 12px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.06);
+      color: rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--border-dark);
+      transition: all 0.2s ease;
+    }
+
+    .src-pill:hover {
+      border-color: var(--amber);
+      color: #FFFFFF;
+    }
+
+    .src-pill.is-active {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: var(--navy);
+    }
+
+    .flow-diagram {
+      display: grid;
+      grid-template-columns: 1fr 24px 1fr 24px 1fr 24px 1.2fr;
+      align-items: stretch;
+      gap: 0;
+      margin-bottom: 18px;
+    }
+
+    .flow-node {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-dark);
+      padding: 15px 14px;
+      position: relative;
+      transition: border-color 0.35s ease, background 0.35s ease, transform 0.35s ease;
+    }
+
+    .flow-node.is-pulse {
+      border-color: var(--amber);
+      background: rgba(255, 167, 43, 0.14);
+      transform: translateY(-2px);
+    }
+
+    .flow-step {
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #FFD28A;
+      margin-bottom: 6px;
+    }
+
+    .flow-node h4 {
+      font-size: 14.5px;
+      margin-bottom: 6px;
+      color: #FFFFFF;
+    }
+
+    .flow-node p {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.74);
+      line-height: 1.42;
+    }
+
+    .utm-code {
+      margin-top: 8px;
+      padding: 7px 8px;
+      background: rgba(0, 0, 0, 0.35);
+      border-left: 2px solid var(--amber);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: #FFE6C3;
+      word-break: break-all;
+    }
+
+    .flow-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--amber);
+      font-weight: 700;
+      font-size: 16px;
+    }
+
+    .split-outputs {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .wa-preview {
+      background: rgba(24, 121, 78, 0.2);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      padding: 12px;
+    }
+
+    .sheets-preview-box {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-dark);
+      padding: 14px;
+    }
+
+    .sheets-table-wrap {
+      overflow-x: auto;
+      margin-top: 10px;
+    }
+
+    .sheets-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+
+    .sheets-table th {
+      background: rgba(255, 255, 255, 0.09);
+      color: #FFD28A;
+      padding: 7px 10px;
+      font-size: 10.5px;
+    }
+
+    .sheets-table td {
+      color: rgba(255, 255, 255, 0.86);
+      padding: 7px 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      background: transparent !important;
+    }
+
+    .sheets-table tr.is-new td {
+      background: rgba(255, 167, 43, 0.16) !important;
+      color: #FFFFFF;
+    }
+
+    /* ========================================================================
+       OVERVIEW GRID MODAL & IMAGE LIGHTBOX
+       ======================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(15, 20, 28, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+    }
+
+    .modal-backdrop.is-open { display: flex; }
+
+    .overview-box {
+      width: 100%;
+      max-width: 1120px;
+      max-height: 86vh;
+      overflow-y: auto;
+      background: #1B232E;
+      border: 1px solid var(--border-dark);
+      padding: 28px;
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .overview-item {
+      text-align: left;
+      padding: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-dark);
+      color: #FFFFFF;
+      transition: all 0.2s ease;
+    }
+
+    .overview-item:hover,
+    .overview-item.is-current {
+      border-color: var(--amber);
+      background: rgba(255, 167, 43, 0.12);
+    }
+
+    .overview-item small {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      color: #FFD28A;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .overview-item strong {
+      font-family: var(--font-display);
+      font-size: 13.5px;
+      font-weight: 600;
+      display: block;
+    }
+
+    .lightbox-box {
+      position: relative;
+      max-width: 92vw;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lightbox-box img {
+      max-height: 78vh;
+      max-width: 90vw;
+      object-fit: contain;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: #FFFFFF;
+    }
+
+    .lightbox-caption {
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      width: 42px;
+      height: 42px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #FFFFFF;
+      font-size: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ========================================================================
+       RESPONSIVE
+       ======================================================================== */
+    @media (max-width: 1024px) {
+      .cover-grid,
+      .grid-2,
+      .grid-3,
+      .grid-4,
+      .grid-asymm,
+      .grid-asymm-rev,
+      .funnel-stage-grid,
+      .repurpose-hub,
+      .overview-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .flow-diagram {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .flow-arrow {
+        transform: rotate(90deg);
+        height: 18px;
+      }
+
+      .cover-photo { height: 280px; }
+      .hub-outputs { grid-template-columns: 1fr; }
+      .swatch-row { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 720px) {
+      .deck-chrome-top,
+      .deck-chrome-bottom { padding: 0 12px; }
+      .slide-inner { padding: 18px 16px 26px; }
+      .chrome-title, .nav-hint, #btn-fullscreen { display: none; }
+      .phase-pill {
+        font-size: 10px;
+        padding: 4px 8px;
+        max-width: 152px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .chrome-btn {
+        height: 32px;
+        padding: 0 10px;
+        font-size: 11px;
+      }
+      .slide-counter { font-size: 12px; margin-right: 2px; }
+      .slide-header { flex-direction: column; align-items: flex-start; gap: 10px; }
+      .cover-meta { grid-template-columns: 1fr; gap: 12px; }
+      .swatch-row { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body class="is-dark-slide">
+
+  <!-- TOP CHROME -->
+  <header class="deck-chrome-top">
+    <div class="chrome-brand">
+      <svg class="chrome-logo" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="34" height="34" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M10 26L18 9L26 26" stroke="currentColor" stroke-width="1.8"/>
+        <line x1="13" y1="20.5" x2="23" y2="20.5" stroke="#FFA72B" stroke-width="2"/>
+      </svg>
+      <span class="chrome-title">Arra Interior Furniture</span>
+      <span class="phase-pill" id="phase-pill">RINGKASAN</span>
+    </div>
+
+    <div class="chrome-actions">
+      <span class="slide-counter" id="slide-counter">01 / 15</span>
+      <button type="button" class="chrome-btn" id="btn-overview" aria-label="Buka daftar semua slide">Daftar Slide (G)</button>
+      <button type="button" class="chrome-btn" id="btn-fullscreen" aria-label="Mode layar penuh">Fullscreen (F)</button>
+    </div>
+  </header>
+
+  <!-- SLIDE STAGE -->
+  <main class="deck-stage" id="deck-stage">
+
+    <!-- ======================================================================
+         SLIDE 1: COVER
+         ====================================================================== -->
+    <section class="slide slide--dark is-active" data-phase="RINGKASAN" data-title="Cover: Strategi Digital Marketing Arra Interior" data-dark="true">
+      <div class="slide-inner">
+        <div class="cover-grid">
+          <div>
+            <p class="eyebrow">Proposal Strategi Pertumbuhan Digital</p>
+            <h1 class="slide-h1">Strategi Digital Marketing Menyeluruh untuk Arra Interior Furniture.</h1>
+            <p class="slide-sub" style="margin-top:18px;">
+              Rencana terstruktur dari hulu ke hilir: membangun fondasi brand dan website, mengaktifkan mesin trafik organik, mengeksekusi iklan berbayar berbasis data kompetitor, hingga sistem tracking UTM dan filter qualified leads ke WhatsApp &amp; Google Sheets.
+            </p>
+            <div style="margin-top:28px; display:flex; flex-wrap:wrap; gap:12px;">
+              <button type="button" class="btn-cta" id="btn-start-deck">Mulai Presentasi &rarr;</button>
+              <a href="https://febrianinspiring.github.io/arra-interior-furniture/" target="_blank" rel="noopener noreferrer" class="chrome-btn" style="height:44px; padding:0 18px; font-size:13.5px;">Buka Prototype Website &nearr;</a>
+            </div>
+
+            <div class="cover-meta">
+              <div>
+                <small>Klien &amp; Area Target</small>
+                <strong>Arra Interior Furniture (Bandung &amp; Jabar)</strong>
+              </div>
+              <div>
+                <small>Horison Eksekusi</small>
+                <strong>Roadmap Optimasi 6 Bulan</strong>
+              </div>
+              <div>
+                <small>Fokus Utama</small>
+                <strong>Qualified Leads &amp; Attribution</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="cover-photo">
+            <img src="assets/preview-hero.jpg" alt="Visual konsep interior modern Arra Interior Furniture">
+            <div class="cover-photo-caption">
+              <strong style="color:#FFFFFF; display:block; font-family:var(--font-display);">Arah Visual Baru Arra Interior</strong>
+              Workshop Cibiru Wetan, Kec. Cileunyi, Kab. Bandung
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 2: GAMBARAN BESAR FUNNEL (STRUCTURED ORDER)
+         ====================================================================== -->
+    <section class="slide slide--alt" data-phase="STRUKTUR FUNNEL" data-title="Arsitektur Funnel & Alur Pembahasan" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Pola Kerja Terstruktur</p>
+            <h2 class="slide-h2">Empat Tahap Funnel Pertumbuhan Arra Interior</h2>
+            <p class="slide-sub">Seluruh strategi disusun berurutan mengikuti alur funnel agar setiap channel saling menguatkan dan tidak berjalan sendiri-sendiri. Klik tahap mana saja untuk langsung melompat ke pembahasannya.</p>
+          </div>
+        </div>
+
+        <div class="funnel-stage-grid">
+          <button type="button" class="funnel-card" data-goto="2">
+            <div>
+              <div class="funnel-step-num">TAHAP 01 / FONDASI</div>
+              <h3 style="margin:8px 0; font-size:20px;">Brand Identity &amp; Website Hub</h3>
+              <ul class="clean-list">
+                <li>Audit kondisi aset saat ini</li>
+                <li>Rebranding logo &amp; Visual Guideline</li>
+                <li>Website satu pintu (Prototype sudah siap)</li>
+              </ul>
+            </div>
+            <span class="funnel-jump">Lihat Tahap 01 &rarr;</span>
+          </button>
+
+          <button type="button" class="funnel-card" data-goto="5">
+            <div>
+              <div class="funnel-step-num">TAHAP 02 / ORGANIC ENGINE</div>
+              <h3 style="margin:8px 0; font-size:20px;">SEO, Local Maps &amp; Konten Omnichannel</h3>
+              <ul class="clean-list">
+                <li>Local SEO Google Maps &amp; aktivasi review</li>
+                <li>SEO Website &amp; Google Images + Riset Keyword</li>
+                <li>Instagram organik &amp; Content Repurposing (Blog, IG, LinkedIn, Threads)</li>
+              </ul>
+            </div>
+            <span class="funnel-jump">Lihat Tahap 02 &rarr;</span>
+          </button>
+
+          <button type="button" class="funnel-card" data-goto="9">
+            <div>
+              <div class="funnel-step-num">TAHAP 03 / PAID ACQUISITION</div>
+              <h3 style="margin:8px 0; font-size:20px;">Meta Ads &amp; Google Search Ads</h3>
+              <ul class="clean-list">
+                <li>Pola kreatif winning Meta Ads Bandung</li>
+                <li>Riset kompetitor Google Search Ads Indonesia</li>
+                <li>Eksekusi peluang Keyword Gap Bandung</li>
+              </ul>
+            </div>
+            <span class="funnel-jump">Lihat Tahap 03 &rarr;</span>
+          </button>
+
+          <button type="button" class="funnel-card" data-goto="11">
+            <div>
+              <div class="funnel-step-num">TAHAP 04 / GROWTH &amp; DATA</div>
+              <h3 style="margin:8px 0; font-size:20px;">UTM Tracking, Filter WA &amp; Database</h3>
+              <ul class="clean-list">
+                <li>Semua trafik terpusat di website + UTM</li>
+                <li>Form kualifikasi filter leads menuju WhatsApp</li>
+                <li>Database Google Sheets &amp; tracking sales/closing</li>
+              </ul>
+            </div>
+            <span class="funnel-jump">Lihat Simulator Live &rarr;</span>
+          </button>
+        </div>
+
+        <div class="panel panel--accent" style="margin-top:22px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;">
+          <div>
+            <strong style="font-family:var(--font-display); color:var(--navy); font-size:15px;">Prinsip Utama Strategi Ini:</strong>
+            <span style="font-size:14.5px; color:var(--text);"> Tidak langsung membakar budget iklan sebelum fondasi brand, website, dan sistem tracking siap menampung serta mengukur setiap calon pembeli.</span>
+          </div>
+          <span class="tag tag--amber">End-to-End Measurable Funnel</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 3: AUDIT KONDISI SAAT INI (BUKTI VISUAL NYATA)
+         ====================================================================== -->
+    <section class="slide" data-phase="TAHAP 1: FONDASI" data-title="Audit Kondisi Aset Digital Saat Ini" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Audit Lapangan</p>
+            <h2 class="slide-h2">Kondisi Digital Arra Interior Furniture Saat Ini</h2>
+            <p class="slide-sub">Empat temuan utama yang menjadi alasan kuat mengapa perbaikan fondasi harus dikerjakan lebih dulu. Klik gambar mana saja untuk memperbesar.</p>
+          </div>
+          <span class="tag tag--red">Klik gambar untuk zoom</span>
+        </div>
+
+        <div class="grid-4">
+          <div class="shot-card" data-zoom="assets/audit-logo.png" data-caption="Audit Logo Lama: Garis terlalu tipis, kontras lemah di ukuran kecil, dan belum memiliki Visual Brand Guideline.">
+            <div class="shot-media shot-media--contain">
+              <img src="assets/audit-logo.png" alt="Logo lama Arra Interior">
+              <span class="shot-zoom-hint">Zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong>1. Logo &amp; Identitas Visual</strong>
+              <span>Garis tipis abu-abu, sulit terbaca di profil HP, serta penulisan belum seragam di semua kanal.</span>
+            </div>
+          </div>
+
+          <div class="shot-card" data-zoom="assets/audit-maps-2.jpg" data-caption="Audit Google Maps: Nomor telepon, jam operasional, dan website masih kosong. Total baru 4 ulasan lama.">
+            <div class="shot-media">
+              <img src="assets/audit-maps-2.jpg" alt="Audit Google Maps missing information">
+              <span class="shot-zoom-hint">Zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong>2. Google Maps Belum Lengkap</strong>
+              <span>Telepon, jam buka, dan link web kosong. Baru 4 review (terbaru 7 bulan lalu, lainnya 2 tahun lalu).</span>
+            </div>
+          </div>
+
+          <div class="shot-card" data-zoom="assets/audit-ig.jpg" data-caption="Audit Instagram @arrainteriorfurniture: 109-111 followers, vakum sejak April 2023, bio tanpa lokasi & link WA.">
+            <div class="shot-media">
+              <img src="assets/audit-ig.jpg" alt="Audit Instagram Arra Interior">
+              <span class="shot-zoom-hint">Zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong>3. Instagram Tidak Terkelola</strong>
+              <span>111 followers, vakum sejak April 2023, bio hanya "Dream it, Hold" tanpa alamat Bandung atau link WA.</span>
+            </div>
+          </div>
+
+          <div class="shot-card" data-zoom="assets/audit-serp.jpg" data-caption="Audit Google Search: Pada kata kunci 'interior furniture bandung', halaman 1 masih diisi akun Instagram.">
+            <div class="shot-media">
+              <img src="assets/audit-serp.jpg" alt="Audit SERP Google interior furniture bandung">
+              <span class="shot-zoom-hint">Zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong>4. Peluang Besar di Google</strong>
+              <span>Kompetitor di kata kunci lokal belum 100% teroptimasi. Halaman 1 masih mudah ditembus dengan SEO.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-3" style="margin-top:20px;">
+          <div class="panel--tint">
+            <strong style="font-family:var(--font-display); color:var(--navy); font-size:14px;">Masalah Kredibilitas</strong>
+            <p style="font-size:13.5px; margin-top:4px;">Calon klien proyek belasan hingga puluhan juta akan selalu mengecek Google Maps, Instagram, dan Website sebelum percaya transfer DP.</p>
+          </div>
+          <div class="panel--tint">
+            <strong style="font-family:var(--font-display); color:var(--navy); font-size:14px;">Potensi Leads Bocor</strong>
+            <p style="font-size:13.5px; margin-top:4px;">Tanpa informasi kontak di Google Maps dan bio Instagram, calon pembeli yang sudah mencari nama Arra justru lari ke kompetitor.</p>
+          </div>
+          <div class="panel--tint">
+            <strong style="font-family:var(--font-display); color:var(--navy); font-size:14px;">Kabar Baiknya</strong>
+            <p style="font-size:13.5px; margin-top:4px;">Arra sudah punya rating 4,8 bintang dan workshop nyata di Bandung. Dengan eksekusi digital rapi, kita bisa langsung menyalip kompetitor lokal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 4: TAHAP 1 FONDASI — REBRANDING & VISUAL GUIDELINE
+         ====================================================================== -->
+    <section class="slide slide--alt" data-phase="TAHAP 1: FONDASI" data-title="Rebranding Logo & Visual Brand Guideline" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Tahap 1: Fondasi Brand</p>
+            <h2 class="slide-h2">Rebranding Logo &amp; Standarisasi Visual Brand Guideline</h2>
+            <p class="slide-sub">Membangun identitas modern arsitektural agar seluruh aset (Website, Instagram, LinkedIn, Proposal RAB, hingga seragam workshop) terlihat satu suara dan bernilai jual tinggi.</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-title">
+              <span>Transformasi Identitas Logo</span>
+              <span class="tag tag--amber">Before &rarr; Arah Baru</span>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:12px;">
+              <div style="border:1px solid var(--border); padding:16px; text-align:center; background:#FAFBFD;">
+                <span class="tag tag--red" style="margin-bottom:10px;">Saat Ini</span>
+                <img src="assets/audit-logo.png" alt="Logo lama Arra" style="height:110px; margin:0 auto; object-fit:contain;">
+                <p style="font-size:12px; color:var(--muted); margin-top:8px;">Garis terlalu tipis, kontras lemah, tidak terbaca saat jadi avatar kecil.</p>
+              </div>
+              <div style="border:1px solid var(--navy); padding:16px; text-align:center; background:var(--navy); color:#FFFFFF; display:flex; flex-direction:column; align-items:center; justify-content:space-between;">
+                <span class="tag" style="background:rgba(255,167,43,0.18); border-color:var(--amber); color:#FFD28A;">Arah Rebranding</span>
+                <div style="display:flex; align-items:center; gap:12px; margin:18px 0;">
+                  <svg width="46" height="46" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                    <rect x="1" y="1" width="34" height="34" stroke="#FFFFFF" stroke-width="1.6"/>
+                    <path d="M10 26L18 9L26 26" stroke="#FFFFFF" stroke-width="1.9"/>
+                    <line x1="13" y1="20.5" x2="23" y2="20.5" stroke="#FFA72B" stroke-width="2.1"/>
+                  </svg>
+                  <div style="text-align:left; line-height:1.08;">
+                    <div style="font-family:var(--font-display); font-size:24px; font-weight:600; letter-spacing:0.08em;">ARRA</div>
+                    <div style="font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,0.72);">Interior Furniture</div>
+                  </div>
+                </div>
+                <p style="font-size:12px; color:rgba(255,255,255,0.72);">Geometris tegas, tajam di ukuran kecil, fleksibel versi gelap &amp; terang.</p>
+              </div>
+            </div>
+
+            <ul class="clean-list" style="margin-top:16px;">
+              <li><strong>Konsistensi Nama Brand:</strong> Menyatukan penamaan resmi menjadi <strong>Arra Interior Furniture</strong> di Website, Google Maps, Instagram, LinkedIn, dan Threads.</li>
+              <li><strong>Kit Visual Guideline:</strong> Panduan resmi logo, palet warna, tipografi, template Carousel/Reels, dan watermark foto proyek asli.</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <div class="panel-title">
+              <span>Sistem Warna &amp; Tipografi Editorial Arsitektur</span>
+              <span class="tag">Visual Guideline</span>
+            </div>
+
+            <div class="swatch-row">
+              <div class="swatch">
+                <div class="swatch-color" style="background:#1E2631;"></div>
+                <div class="swatch-info"><strong>#1E2631</strong>Charcoal Navy</div>
+              </div>
+              <div class="swatch">
+                <div class="swatch-color" style="background:#414C56;"></div>
+                <div class="swatch-info"><strong>#414C56</strong>Slate Grey</div>
+              </div>
+              <div class="swatch">
+                <div class="swatch-color" style="background:#FFA72B;"></div>
+                <div class="swatch-info"><strong>#FFA72B</strong>Warm Amber</div>
+              </div>
+              <div class="swatch">
+                <div class="swatch-color" style="background:#F7F8FA;"></div>
+                <div class="swatch-info"><strong>#F7F8FA</strong>Off-White</div>
+              </div>
+              <div class="swatch">
+                <div class="swatch-color" style="background:#FFFFFF; border-bottom:1px solid #eee;"></div>
+                <div class="swatch-info"><strong>#FFFFFF</strong>Pure White</div>
+              </div>
+            </div>
+
+            <div style="margin-top:18px; padding-top:16px; border-top:1px solid var(--border); display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+              <div>
+                <small style="font-family:var(--font-display); font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted);">Font Judul &amp; UI</small>
+                <div style="font-family:var(--font-display); font-size:24px; font-weight:500; color:var(--navy); letter-spacing:-0.03em; margin-top:4px;">Plus Jakarta Sans</div>
+                <p style="font-size:13px; color:var(--muted); margin-top:4px;">Bersih, modern, berkarakter arsitektural dengan bobot Medium (500) yang elegan.</p>
+              </div>
+              <div>
+                <small style="font-family:var(--font-display); font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted);">Font Paragraf &amp; Data</small>
+                <div style="font-family:var(--font-body); font-size:22px; font-weight:400; color:var(--navy); margin-top:4px;">Schibsted Grotesk</div>
+                <p style="font-size:13px; color:var(--muted); margin-top:4px;">Nyaman dibaca panjang untuk artikel SEO, detail spesifikasi material, dan proposal.</p>
+              </div>
+            </div>
+
+            <div style="margin-top:14px; padding:12px 14px; background:var(--amber-soft); border-left:3px solid var(--amber); font-size:13px; color:var(--navy);">
+              <strong>Ciri Khas Gaya:</strong> Sudut tajam arsitektural (<code>0px</code>), tombol bergaris bawah (<em>underlined CTA</em>) dengan aksen hover Warm Amber, dan ruang napas lega agar foto proyek menjadi bintang utama.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 5: TAHAP 1 FONDASI — WEBSITE HUB & PROTOTYPE LIVE
+         ====================================================================== -->
+    <section class="slide" data-phase="TAHAP 1: FONDASI" data-title="Website sebagai Pusat Konversi + Prototype Live" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Tahap 1: Fondasi Digital</p>
+            <h2 class="slide-h2">Website sebagai Satu Pintu Konversi (Prototype Sudah Siap)</h2>
+            <p class="slide-sub">Konsep halaman utama website Arra Interior Furniture sudah dirancang, diaudit responsivitas dan aksesibilitasnya, serta dapat langsung dicek online sekarang juga.</p>
+          </div>
+          <a href="https://febrianinspiring.github.io/arra-interior-furniture/" target="_blank" rel="noopener noreferrer" class="btn-cta">Cek Live Prototype &nearr;</a>
+        </div>
+
+        <div class="grid-asymm">
+          <div class="panel" style="padding:0; overflow:hidden;">
+            <div style="background:var(--navy); padding:10px 14px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; color:#FFFFFF; font-size:12px;">
+              <span style="font-family:monospace; color:#FFD28A; word-break:break-all;">https://febrianinspiring.github.io/arra-interior-furniture/</span>
+              <span class="tag tag--green">Live &amp; Audited</span>
+            </div>
+            <div style="display:grid; grid-template-columns:1.2fr 0.8fr; gap:2px; background:var(--border);">
+              <img src="assets/preview-hero.jpg" alt="Preview Hero Website Arra" style="height:290px; width:100%; object-fit:cover;">
+              <img src="assets/preview-kitchen.jpg" alt="Preview Layanan Kitchen Set Arra" style="height:290px; width:100%; object-fit:cover;">
+            </div>
+            <div style="padding:16px 20px; background:#FAFBFD; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+              <span style="font-size:13px;"><strong>12 Section Lengkap:</strong> Hero Slideshow, Visi, Statistik, Layanan, Showcase, 4 Tahap Kerja, Material, Portofolio, Artikel, Form Konsultasi, &amp; Footer.</span>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:16px;">
+            <div class="panel panel--accent">
+              <div class="panel-title">Mengapa Website Menjadi Kunci Utama?</div>
+              <ul class="clean-list">
+                <li><strong>Aset Milik Sendiri:</strong> Tidak bergantung pada algoritma media sosial yang bisa berubah sewaktu-waktu.</li>
+                <li><strong>Pusat Tracking UTM:</strong> Menjadi gerbang pencatatan asal setiap pengunjung dari iklan, SEO, Maps, dan medsos.</li>
+                <li><strong>Halaman Layanan Khusus:</strong> Nantinya dilengkapi landing page spesifik (<code>/kitchen-set-bandung</code>, <code>/wardrobe</code>, <code>/interior-cafe</code>) untuk menaikkan konversi iklan dan SEO.</li>
+                <li><strong>Filter Leads ke WhatsApp:</strong> Pengunjung mengisi data kebutuhan singkat lalu otomatis terhubung ke WhatsApp admin dan tercatat di Google Sheets.</li>
+              </ul>
+            </div>
+
+            <div class="panel--tint">
+              <strong style="font-family:var(--font-display); font-size:13.5px; color:var(--navy);">Standar Kualitas Audit Prototype:</strong>
+              <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;">
+                <span class="tag tag--green">0 Console Error</span>
+                <span class="tag tag--green">Mobile &amp; Desktop Friendly</span>
+                <span class="tag tag--green">SEO Semantic H1-H3</span>
+                <span class="tag tag--green">Single Clear CTA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 6: TAHAP 2 ORGANIC — LOCAL SEO (GOOGLE MAPS)
+         ====================================================================== -->
+    <section class="slide slide--alt" data-phase="TAHAP 2: ORGANIC" data-title="Local SEO: Optimasi Google Maps / GBP" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Tahap 2: Organic Engine (Bagian 1 dari 4)</p>
+            <h2 class="slide-h2">Local SEO: Menguasai Google Maps Area Bandung &amp; Sekitarnya</h2>
+            <p class="slide-sub">Calon klien interior hampir selalu mencari vendor terdekat di Google Maps. Saat ini profil Arra Interior di Cibiru Wetan masih kosong informasinya dan minim ulasan baru.</p>
+          </div>
+          <span class="tag tag--amber">Quick Win Bulan 1-2</span>
+        </div>
+
+        <div class="grid-3" style="margin-bottom:20px;">
+          <div class="shot-card" data-zoom="assets/audit-maps-1.jpg" data-caption="Lokasi Arra Interior di Jl. Bayangkara No.166, Cibiru Wetan, Kec. Cileunyi, Kab. Bandung. Rating 4,8 dari 4 ulasan.">
+            <div class="shot-media">
+              <img src="assets/audit-maps-1.jpg" alt="Google Maps Overview Arra Interior">
+              <span class="shot-zoom-hint">Zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong>Profil &amp; Lokasi Workshop</strong>
+              <span>Rating 4,8 bagus, namun baru 4 ulasan. Potensi besar untuk area Cibiru, Cileunyi, Jatinangor, &amp; Bandung Timur.</span>
+            </div>
+          </div>
+
+          <div class="shot-card" data-zoom="assets/audit-maps-2.jpg" data-caption="Data penting masih kosong: Nomor Telepon, Jam Operasional, dan Link Website belum diisi.">
+            <div class="shot-media">
+              <img src="assets/audit-maps-2.jpg" alt="Google Maps Missing Information">
+              <span class="shot-zoom-hint">Zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong>Informasi Vital Kosong</strong>
+              <span>Nomor WA/telepon, jam buka workshop, dan link website belum terpasang sama sekali.</span>
+            </div>
+          </div>
+
+          <div class="shot-card" data-zoom="assets/audit-maps-3.jpg" data-caption="Ulasan terakhir 7 bulan lalu, sebelumnya 2 tahun lalu. Belum ada program aktivasi review setelah proyek selesai.">
+            <div class="shot-media">
+              <img src="assets/audit-maps-3.jpg" alt="Google Maps Reviews">
+              <span class="shot-zoom-hint">Zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong>Review Lama &amp; Minim Foto</strong>
+              <span>Ulasan terakhir 7 bulan lalu dan 2 tahun lalu. Belum ada dokumentasi berkala proyek terbaru.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel panel--accent">
+          <div class="panel-title">Rencana Aksi Optimasi Local SEO Arra Interior</div>
+          <div class="grid-4" style="margin-top:8px;">
+            <div>
+              <strong style="font-family:var(--font-display); font-size:13.5px; color:var(--navy);">1. Lengkapi Profil 100%</strong>
+              <p style="font-size:13px; margin-top:4px;">Isi NAP konsisten (Nama, Alamat, No. WA), jam operasional, link website (dengan UTM Maps), kategori sekunder, &amp; area layanan Bandung Raya.</p>
+            </div>
+            <div>
+              <strong style="font-family:var(--font-display); font-size:13.5px; color:var(--navy);">2. Katalog Layanan &amp; Foto</strong>
+              <p style="font-size:13px; margin-top:4px;">Unggah rutin foto proyek nyata (kitchen set, wardrobe, proses workshop) dengan penamaan file dan geotag Bandung.</p>
+            </div>
+            <div>
+              <strong style="font-family:var(--font-display); font-size:13.5px; color:var(--navy);">3. SOP Aktivasi Review</strong>
+              <p style="font-size:13px; margin-top:4px;">Setiap serah terima proyek, kirim link review langsung ke klien lama &amp; baru. Target naik dari 4 ke 30+ ulasan bintang 5 dalam 6 bulan.</p>
+            </div>
+            <div>
+              <strong style="font-family:var(--font-display); font-size:13.5px; color:var(--navy);">4. Fondasi Iklan Maps</strong>
+              <p style="font-size:13px; margin-top:4px;">Profil Maps yang kuat menjadi syarat wajib agar nantinya bisa menempelkan <em>Location Extension</em> pada Google Search Ads.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 7: TAHAP 2 ORGANIC — SEO, GOOGLE IMAGES & KEYWORD EXPLORER
+         ====================================================================== -->
+    <section class="slide" data-phase="TAHAP 2: ORGANIC" data-title="SEO Website, Google Images & Riset Kata Kunci" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Tahap 2: Organic Engine (Bagian 2 dari 4)</p>
+            <h2 class="slide-h2">Peluang SEO, Google Images &amp; Peta Kata Kunci Bandung</h2>
+            <p class="slide-sub">Persaingan pencarian lokal di Bandung belum teroptimasi penuh (akun Instagram masih menempati halaman 1). Klik tab di bawah untuk menjelajahi daftar kata kunci target.</p>
+          </div>
+        </div>
+
+        <div class="grid-asymm-rev">
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <div class="shot-card" data-zoom="assets/audit-serp.jpg" data-caption="SERP 'interior furniture bandung': Akun Instagram masih tampil di posisi atas, tanda persaingan SEO website masih sangat bisa dimenangkan.">
+              <div class="shot-media" style="height:145px;">
+                <img src="assets/audit-serp.jpg" alt="SERP Google interior furniture bandung">
+                <span class="shot-zoom-hint">Zoom</span>
+              </div>
+              <div class="shot-cap">
+                <strong>Peluang Halaman 1 Google Search</strong>
+                <span>Masih didominasi akun medsos &amp; situs lokal yang belum optimal 100%.</span>
+              </div>
+            </div>
+
+            <div class="shot-card" data-zoom="assets/audit-images.jpg" data-caption="Google Images 'interior furniture bandung': Masih banyak diisi postingan Instagram. Optimasi Image SEO (alt-text & nama file) berpeluang besar.">
+              <div class="shot-media" style="height:145px;">
+                <img src="assets/audit-images.jpg" alt="Google Images interior furniture bandung">
+                <span class="shot-zoom-hint">Zoom</span>
+              </div>
+              <div class="shot-cap">
+                <strong>Peluang Google Images SEO</strong>
+                <span>Foto portofolio di website dengan alt-text &amp; struktur rapi bisa menjaring pencari inspirasi visual.</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="tab-bar" role="tablist" aria-label="Kategori Riset Kata Kunci">
+              <button type="button" class="tab-btn is-active" data-tab="kw-utama">Utama (High Intent)</button>
+              <button type="button" class="tab-btn" data-tab="kw-produk">Produk &amp; Ruangan</button>
+              <button type="button" class="tab-btn" data-tab="kw-local">Hyper-Local Quick Win</button>
+              <button type="button" class="tab-btn" data-tab="kw-harga">Harga &amp; Edukasi</button>
+            </div>
+
+            <div class="tab-panel is-active" id="kw-utama">
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Kata Kunci Utama</th>
+                      <th>Est. Vol / Bln</th>
+                      <th>Persaingan</th>
+                      <th>Halaman Target</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>interior furniture bandung</strong></td><td>100 - 500</td><td><span class="tag tag--green">Rendah - Med</span></td><td>Homepage</td></tr>
+                    <tr><td><strong>jasa interior bandung</strong></td><td>500 - 1.500</td><td><span class="tag tag--amber">Medium</span></td><td>Homepage / Layanan</td></tr>
+                    <tr><td><strong>custom furniture bandung</strong></td><td>300 - 1.000</td><td><span class="tag tag--amber">Medium</span></td><td>Layanan Custom</td></tr>
+                    <tr><td><strong>furniture custom bandung</strong></td><td>300 - 1.000</td><td><span class="tag tag--amber">Medium</span></td><td>Layanan Custom</td></tr>
+                    <tr><td><strong>kontraktor interior bandung</strong></td><td>200 - 700</td><td><span class="tag tag--amber">Medium</span></td><td>Homepage / Maps</td></tr>
+                    <tr><td><strong>desain interior bandung</strong></td><td>1.000 - 2.400</td><td><span class="tag tag--red">Tinggi</span></td><td>Homepage</td></tr>
+                    <tr><td><strong>workshop interior bandung</strong></td><td>100 - 300</td><td><span class="tag tag--green">Rendah</span></td><td>Tentang / Maps</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="kw-produk">
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Kategori</th>
+                      <th>Kata Kunci Spesifik (Konversi Tinggi)</th>
+                      <th>Keterangan</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Kitchen Set</strong></td><td><code>kitchen set bandung</code>, <code>jasa pembuatan kitchen set bandung</code>, <code>kitchen set minimalis bandung</code>, <code>kitchen set hpl / duco bandung</code></td><td>Volume terbesar (1.000 - 3.300/bln). Wajib halaman khusus.</td></tr>
+                    <tr><td><strong>Lemari / Wardrobe</strong></td><td><code>custom lemari pakaian bandung</code>, <code>wardrobe bandung</code>, <code>walk in closet bandung</code>, <code>lemari bawah tangga bandung</code></td><td>High intent, cocok untuk Image SEO &amp; portofolio.</td></tr>
+                    <tr><td><strong>Ruang &amp; Backdrop</strong></td><td><code>backdrop tv bandung</code>, <code>interior kamar tidur bandung</code>, <code>partisi ruangan bandung</code></td><td>Sering dipesan sepaket dengan kitchen set.</td></tr>
+                    <tr><td><strong>Komersial / B2B</strong></td><td><code>interior cafe bandung</code>, <code>interior kantor bandung</code>, <code>jasa interior apartemen bandung</code></td><td>Nilai proyek besar, selaras dengan LinkedIn B2B.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="kw-local">
+              <div class="panel panel--accent">
+                <div class="panel-title">Keunggulan Geografis Workshop Cibiru Wetan, Cileunyi</div>
+                <p style="font-size:13.5px; margin-bottom:12px;">Area Bandung Timur memiliki persaingan jauh lebih longgar dibanding pusat kota, sekaligus menghemat biaya survei dan ongkir workshop.</p>
+                <div style="display:flex; flex-wrap:wrap; gap:8px;">
+                  <span class="tag tag--green">interior cibiru</span>
+                  <span class="tag tag--green">kitchen set cibiru</span>
+                  <span class="tag tag--green">kitchen set cileunyi</span>
+                  <span class="tag tag--green">furniture custom cileunyi</span>
+                  <span class="tag tag--amber">kitchen set jatinangor</span>
+                  <span class="tag tag--amber">jasa interior jatinangor</span>
+                  <span class="tag">furniture bandung timur</span>
+                  <span class="tag">jasa interior ujungberung</span>
+                  <span class="tag">kitchen set antapani</span>
+                  <span class="tag">interior rancaekek</span>
+                </div>
+                <p style="font-size:13px; color:var(--muted); margin-top:14px;"><strong>Catatan Jatinangor:</strong> Kawasan kos eksklusif, apartemen mahasiswa, perumahan baru, dan kafe yang terus tumbuh sangat dekat dengan workshop Arra.</p>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="kw-harga">
+              <div class="grid-2" style="gap:14px;">
+                <div class="panel--tint">
+                  <div class="panel-title">Intent Harga &amp; Siap Survei</div>
+                  <ul class="clean-list">
+                    <li><code>harga kitchen set per meter bandung</code></li>
+                    <li><code>biaya jasa desain interior bandung</code></li>
+                    <li><code>jasa kitchen set bergaransi bandung</code></li>
+                    <li><code>jasa interior free survey bandung</code></li>
+                  </ul>
+                </div>
+                <div class="panel--tint">
+                  <div class="panel-title">Artikel Blog &amp; Image SEO</div>
+                  <ul class="clean-list">
+                    <li><code>perbedaan plywood blockboard dan pvc</code></li>
+                    <li><code>bahan kitchen set tahan air anti rayap</code></li>
+                    <li><code>cara hitung RAB custom furniture per meter</code></li>
+                    <li><code>inspirasi backdrop tv kayu minimalis</code></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size:12px; color:var(--muted); margin-top:10px;">*Estimasi volume disusun dari analisis pola pencarian pasar Bandung &amp; live SERP Google sebagai acuan prioritas halaman dan iklan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 8: TAHAP 2 ORGANIC — INSTAGRAM AUDIT & STRATEGI
+         ====================================================================== -->
+    <section class="slide slide--alt" data-phase="TAHAP 2: ORGANIC" data-title="Instagram Organik: Audit vs Kompetitor Aktif" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Tahap 2: Organic Engine (Bagian 3 dari 4)</p>
+            <h2 class="slide-h2">Audit Instagram &amp; Strategi Membangun Visibilitas Organik</h2>
+            <p class="slide-sub">Perbandingan langsung antara akun <code>@arrainteriorfurniture</code> saat ini dengan kompetitor lokal Bandung yang aktif dan tampil di halaman 1 Google (<code>@furniturinteriorbandung</code>).</p>
+          </div>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom:20px;">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:18%;">Aspek Audit</th>
+                <th style="width:38%;">@arrainteriorfurniture (Saat Ini)</th>
+                <th style="width:44%;">@furniturinteriorbandung (Kompetitor 20,2K Followers)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Keaktifan</strong></td>
+                <td>~109-111 followers, terakhir posting <strong>April 2023</strong> (vakum)</td>
+                <td><strong>20.2K followers</strong>, aktif konsisten hingga Desember 2026</td>
+              </tr>
+              <tr>
+                <td><strong>Bio &amp; CTA</strong></td>
+                <td>Hanya "Dream it, Hold" + hashtag; tanpa lokasi Bandung &amp; link WA</td>
+                <td>Jelas &amp; konversif: pengalaman, <em>Free Konsultasi &amp; Survey</em>, Bandung, link order klik langsung</td>
+              </tr>
+              <tr>
+                <td><strong>Highlights</strong></td>
+                <td>Kosong (belum ada folder portofolio)</td>
+                <td>Lengkap dikelompokkan per proyek klien sebagai bukti <em>social proof</em></td>
+              </tr>
+              <tr>
+                <td><strong>Format Konten</strong></td>
+                <td>50% Carousel grafis teori, 41,7% foto tunggal, hanya <strong>8,3% Reels</strong></td>
+                <td><strong>100% Reels</strong> di 12 postingan terbaru (video lapangan, survei, instalasi, hasil jadi)</td>
+              </tr>
+              <tr>
+                <td><strong>Gaya Hook</strong></td>
+                <td>Informatif pasif, belum ada ajakan konsultasi/budget</td>
+                <td>Dialog klien-kontraktor + sebut lokasi perumahan + 3 USP (Free Survey, 3D, Ongkir)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="grid-3">
+          <div class="panel panel--accent">
+            <div class="panel-title">1. Perbaikan Profil (Minggu 1)</div>
+            <ul class="clean-list">
+              <li>Ganti avatar ke logo rebranding baru.</li>
+              <li>Bio fokus konversi: Jasa Custom Furniture Bandung (Workshop Sendiri) + Free Survei + 1 link Website (UTM Instagram).</li>
+              <li>Buat <strong>5 Story Highlights</strong>: <em>Kitchen Set, Wardrobe, Living &amp; TV, Workshop, Testimoni &amp; FAQ</em>.</li>
+            </ul>
+          </div>
+          <div class="panel panel--accent">
+            <div class="panel-title">2. Kombinasi Menang: Otentik + Rapi</div>
+            <ul class="clean-list">
+              <li><strong>2-3 Reels / minggu (Reach):</strong> Video nyata dari lokasi proyek &amp; workshop Cibiru dengan hook 3 detik pertama.</li>
+              <li><strong>1 Carousel / minggu (Save):</strong> Edukasi material, ergonomi ukuran, dan breakdown budget dalam visual brand yang rapi.</li>
+            </ul>
+          </div>
+          <div class="panel panel--accent">
+            <div class="panel-title">3. Pancing Interaksi &amp; Geo-SEO</div>
+            <ul class="clean-list">
+              <li>Tutup caption dengan CTA tunggal (arahkan ke link profil atau komentar kata kunci "INFO").</li>
+              <li>Sertakan geo-hashtag lokal: <code>#kitchensetbandungtimur</code>, <code>#interiorcibiru</code>, <code>#interiorjatinangor</code>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 9: TAHAP 2 ORGANIC — CONTENT MARKETING REPURPOSING ENGINE
+         ====================================================================== -->
+    <section class="slide" data-phase="TAHAP 2: ORGANIC" data-title="Content Marketing: 1 Topik ke 4 Channel" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Tahap 2: Organic Engine (Bagian 4 dari 4)</p>
+            <h2 class="slide-h2">Mesin Content Repurposing: 1 Topik Inti &rarr; 4 Channel</h2>
+            <p class="slide-sub">Agar produksi efisien dan konsisten, setiap minggu 1 topik riset mendalam dipecah menjadi konten <em>long-form</em> dan <em>short-form</em> untuk Website, LinkedIn, Instagram, dan Threads. Klik pilar di bawah untuk melihat simulasinya.</p>
+          </div>
+        </div>
+
+        <div class="tab-bar" id="pillar-tabs">
+          <button type="button" class="tab-btn is-active" data-pillar="0">Pilar 1: Material &amp; Daya Tahan</button>
+          <button type="button" class="tab-btn" data-pillar="1">Pilar 2: Transparansi Harga &amp; RAB</button>
+          <button type="button" class="tab-btn" data-pillar="2">Pilar 3: Solusi Ruang Sempit</button>
+          <button type="button" class="tab-btn" data-pillar="3">Pilar 4: Studi Kasus Proyek</button>
+        </div>
+
+        <div class="repurpose-hub">
+          <div class="hub-core">
+            <div>
+              <span class="tag" style="background:rgba(255,167,43,0.18); border-color:var(--amber); color:#FFD28A; margin-bottom:14px;">1 TOPIK PILAR MINGGUAN</span>
+              <h3 id="hub-pillar-title" style="font-size:24px; line-height:1.25; color:#FFFFFF; margin-bottom:12px;">Material Kitchen Set &amp; Ketahanan Iklim Bandung</h3>
+              <p id="hub-pillar-desc" style="font-size:14px; color:rgba(255,255,255,0.78); line-height:1.55;">
+                Menjawab ketakutan terbesar calon pembeli custom furniture agar tidak tertipu bahan serbuk kayu tipis yang cepat lapuk dan berjamur di udara lembap Bandung.
+              </p>
+            </div>
+            <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--border-dark); font-size:12.5px; color:#FFD28A;">
+              Semua 4 channel membawa tautan UTM unik yang bermuara ke Website Arra Interior.
+            </div>
+          </div>
+
+          <div class="hub-outputs" id="hub-outputs">
+            <div class="output-card">
+              <div class="output-channel">1. Website Artikel (Long-Form SEO)</div>
+              <div class="output-title" id="out-blog-title"></div>
+              <div class="output-note" id="out-blog-note"></div>
+            </div>
+            <div class="output-card">
+              <div class="output-channel">2. LinkedIn (Long-Form / PDF B2B)</div>
+              <div class="output-title" id="out-li-title"></div>
+              <div class="output-note" id="out-li-note"></div>
+            </div>
+            <div class="output-card">
+              <div class="output-channel">3. Instagram (Carousel + Short Video Reels)</div>
+              <div class="output-title" id="out-ig-title"></div>
+              <div class="output-note" id="out-ig-note"></div>
+            </div>
+            <div class="output-card">
+              <div class="output-channel">4. Threads (Utas Percakapan / 4-6 Post)</div>
+              <div class="output-title" id="out-th-title"></div>
+              <div class="output-note" id="out-th-note"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 10: TAHAP 3 PAID ADS — META ADS LIBRARY RESEARCH
+         ====================================================================== -->
+    <section class="slide slide--alt" data-phase="TAHAP 3: PAID ADS" data-title="Meta Ads: Riset Ads Library & Pola Winning" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Tahap 3: Paid Acquisition (Bagian 1 dari 2)</p>
+            <h2 class="slide-h2">Riset Meta Ads Library: Pola Iklan Winning di Bandung</h2>
+            <p class="slide-sub">Kami menganalisis iklan aktif di Indonesia (<code>kitchen set bandung</code> ~200 iklan, <code>custom furniture bandung</code> ~110 iklan). Iklan winning diidentifikasi dari durasi tayang terlama (2-12 bulan) &amp; multi-versi A/B test.</p>
+          </div>
+        </div>
+
+        <div class="grid-asymm">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pengiklan Winning</th>
+                  <th>Durasi / Sinyal</th>
+                  <th>Format</th>
+                  <th>Hook &amp; Offer Kunci</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Custom Furniture Bandung</strong></td>
+                  <td><span class="tag tag--green">~12 Bulan</span></td>
+                  <td>Video</td>
+                  <td>Konsultasi konsep sesuai budget + Free Survei, aksesoris, LED &amp; ongkir</td>
+                </tr>
+                <tr>
+                  <td><strong>Furniture Cimahi</strong></td>
+                  <td><span class="tag tag--green">~10,5 Bulan</span></td>
+                  <td>Video</td>
+                  <td>Proyek bernama ("Project Bapak Dhani") + 8 Gratis + Garansi 3 bln + CTA WA</td>
+                </tr>
+                <tr>
+                  <td><strong>Ars Living Meubel</strong></td>
+                  <td><span class="tag tag--amber">5 Iklan Identik</span></td>
+                  <td>Video</td>
+                  <td>Hook anti-kecewa ("lihat langsung ke showroom") + custom tanpa biaya ekstra</td>
+                </tr>
+                <tr>
+                  <td><strong>FARABI Custom Cimahi</strong></td>
+                  <td><span class="tag tag--amber">4 Variasi Uji</span></td>
+                  <td>Video</td>
+                  <td>Testimoni hasil 3 minggu ("Ibu Nita puas") + direct response sapa "Bunda"</td>
+                </tr>
+                <tr>
+                  <td><strong>Kitchenset Bandung ID</strong></td>
+                  <td><span class="tag">~7 Minggu</span></td>
+                  <td>Video</td>
+                  <td>"Bukan serbuk kayu tipis!" + Multiplek 18mm &amp; HPL Taco + 7 Bonus Gratis</td>
+                </tr>
+                <tr>
+                  <td><strong>Yuka.interior / Intrust</strong></td>
+                  <td><span class="tag tag--amber">Multi-Versi</span></td>
+                  <td>Video</td>
+                  <td>Price anchor jelas ("mulai 1,8 jutaan/m") + kuota terbatas + Free Survei &amp; 3D</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <div class="panel panel--accent">
+              <div class="panel-title">5 Pola Wajib dari Iklan Winning</div>
+              <ul class="clean-list">
+                <li><strong>Video Walkthrough Menang Telak:</strong> Hampir semua iklan tahan 2-12 bulan berupa video hasil jadi &amp; serah terima, bukan grafis statis.</li>
+                <li><strong>Free Value Stack &gt; Diskon Persen:</strong> Gabungkan 5-7 bonus bebas risiko (Free Survei, Desain 3D, RAB Transparan, LED, Rak Piring, Garansi).</li>
+                <li><strong>Price Anchor / Budget Fit:</strong> Sebut estimasi mulai harga/meter agar hanya menarik calon klien serius.</li>
+                <li><strong>Transparansi Bahan:</strong> Sebut jelas Multiplek 18mm, HPL Taco, engsel slow-motion.</li>
+                <li><strong>Jangkar Workshop Fisik:</strong> Menyebut lokasi Cibiru Wetan, Bandung menaikkan kepercayaan transaksi bernilai besar.</li>
+              </ul>
+            </div>
+
+            <div class="panel" style="background:var(--navy); color:#FFFFFF;">
+              <div class="panel-title" style="color:#FFD28A;">3 Konsep Video Awal untuk Arra Interior</div>
+              <p style="font-size:13px; color:rgba(255,255,255,0.82); line-height:1.5;">
+                <strong>Video 1:</strong> Room tour hasil jadi + nama area Bandung.<br>
+                <strong>Video 2:</strong> Workshop Cibiru + tes material Multiplek 18mm &amp; HPL.<br>
+                <strong>Video 3:</strong> Estimasi harga per meter + 6 Bonus Gratis &rarr; diarahkan ke <strong>Website + UTM &rarr; Form-to-WA</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 11: TAHAP 3 PAID ADS — GOOGLE SEARCH ADS COMPETITORS
+         ====================================================================== -->
+    <section class="slide" data-phase="TAHAP 3: PAID ADS" data-title="Google Search Ads: Kompetitor & Keyword Gap" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Tahap 3: Paid Acquisition (Bagian 2 dari 2)</p>
+            <h2 class="slide-h2">Riset Google Search Ads Nasional &amp; Keyword Gap Bandung</h2>
+            <p class="slide-sub">Hasil inspeksi Google Ads Transparency Center (Indonesia) &amp; pencarian live Google Search. Target iklan Arra akan difokuskan ketat ke Bandung &amp; Jawa Barat.</p>
+          </div>
+        </div>
+
+        <div class="grid-asymm-rev">
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <div class="panel" style="background:var(--navy); color:#FFFFFF; border-left:4px solid var(--amber);">
+              <span class="tag" style="background:rgba(255,167,43,0.18); border-color:var(--amber); color:#FFD28A; margin-bottom:10px;">TEMUAN PELUANG BESAR</span>
+              <h3 style="font-size:20px; color:#FFFFFF; margin-bottom:8px;">Keyword Gap di Bandung Masih Sangat Longgar</h3>
+              <p style="font-size:13.5px; color:rgba(255,255,255,0.82); line-height:1.55;">
+                Saat dicek live di Google Search Indonesia, kata kunci <code>kitchen set bandung</code> memiliki 4 slot iklan aktif (Homipedia, Dekoruma, Livin). Namun pada kata kunci high-intent lainnya:
+              </p>
+              <ul class="clean-list" style="margin-top:10px; color:#FFFFFF;">
+                <li><code>jasa desain interior bandung</code> &rarr; <strong>0 iklan aktif</strong></li>
+                <li><code>jasa interior bandung</code> &rarr; <strong>0 iklan aktif</strong></li>
+                <li><code>custom furniture bandung</code> &rarr; <strong>0 iklan aktif</strong></li>
+                <li><code>jasa pembuatan kitchen set bandung</code> &rarr; <strong>0 iklan aktif</strong></li>
+              </ul>
+            </div>
+
+            <div class="panel--tint">
+              <div class="panel-title">Formula Iklan Google Search untuk Arra</div>
+              <ul class="clean-list">
+                <li><strong>Headline 3 Lapis:</strong> Kota + Layanan | Gratis Survei, 3D &amp; RAB | Workshop Bandung Bergaransi.</li>
+                <li><strong>Ekstensi Wajib:</strong> Image Extension, Location Extension (GBP Maps), Sitelink Harga &amp; Portofolio.</li>
+                <li><strong>Landing Page Khusus:</strong> Trafik iklan masuk ke halaman layanan spesifik + Form-to-WA (bukan halaman umum).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pemain / Brand Besar</th>
+                  <th>Iklan Text (30 Hr)</th>
+                  <th>Strategi &amp; Pola Copy yang Dipelajari</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Dekoruma</strong></td>
+                  <td><strong>53 iklan</strong></td>
+                  <td>Harga transparan, Garansi 2 Tahun, Cicilan 0%, landing page per kategori (<code>/interior/kitchen</code>).</td>
+                </tr>
+                <tr>
+                  <td><strong>Homipedia</strong></td>
+                  <td><strong>62 iklan</strong></td>
+                  <td><strong>Double placement</strong> (Search Ad #1 + Map Pack Sponsored 4,9&#9733;) di <code>kitchen set bandung</code>, sitelink harga per meter.</td>
+                </tr>
+                <tr>
+                  <td><strong>Lifetime Design</strong></td>
+                  <td><strong>16 iklan</strong></td>
+                  <td>Strategi multi-domain per layanan + GBP Location Extension menampilkan rating bintang.</td>
+                </tr>
+                <tr>
+                  <td><strong>Delution</strong></td>
+                  <td><strong>5 iklan</strong></td>
+                  <td>Multi-domain layanan + ekstensi WhatsApp &amp; Image Extension proyek.</td>
+                </tr>
+                <tr>
+                  <td><strong>Metaphor &amp; Alanza</strong></td>
+                  <td><strong>1 - 3 iklan</strong></td>
+                  <td>Subdomain khusus iklan (<code>offer.</code>), angka kredibilitas tahun pengalaman &amp; jumlah proyek.</td>
+                </tr>
+                <tr>
+                  <td><strong>Livin Desain Interior</strong></td>
+                  <td><strong>1 iklan</strong></td>
+                  <td>Bahasa anti-ribet: "Bandung | terima beres tanpa repot | gratis pemasangan".</td>
+                </tr>
+                <tr>
+                  <td><strong>Arsitag &amp; Sejasa</strong></td>
+                  <td><strong>1 - 1K iklan</strong></td>
+                  <td>Lead magnet "Kalkulator Biaya", garansi pengerjaan, dan halaman lokal spesifik.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 12: TAHAP 4 GROWTH MARKETING — INTERACTIVE FLOW SIMULATOR!
+         ====================================================================== -->
+    <section class="slide slide--dark" data-phase="TAHAP 4: GROWTH & DATA" data-title="Simulator Flow Growth Marketing & Attribution" data-dark="true">
+      <div class="slide-inner">
+        <div class="slide-header" style="margin-bottom:18px; padding-bottom:14px;">
+          <div>
+            <p class="eyebrow">Tahap 4: Sistem Growth Marketing &amp; Closed-Loop Attribution</p>
+            <h2 class="slide-h2">Satu Pintu Website &rarr; Filter Qualified Leads &rarr; WA &amp; Database</h2>
+            <p class="slide-sub">Pilih salah satu sumber traffic di bawah lalu klik <strong>"Simulasikan Lead Masuk"</strong> untuk melihat bagaimana sistem bekerja otomatis dari klik pertama hingga tercatat ke penjualan.</p>
+          </div>
+        </div>
+
+        <!-- Simulator Controls -->
+        <div class="sim-toolbar">
+          <div class="sim-sources" id="sim-sources">
+            <button type="button" class="src-pill is-active" data-src="google_ads">Google Search Ads</button>
+            <button type="button" class="src-pill" data-src="meta_ads">Meta Ads (IG/FB)</button>
+            <button type="button" class="src-pill" data-src="seo_blog">SEO Artikel</button>
+            <button type="button" class="src-pill" data-src="google_maps">Google Maps</button>
+            <button type="button" class="src-pill" data-src="instagram">Instagram Organik</button>
+            <button type="button" class="src-pill" data-src="linkedin">LinkedIn B2B</button>
+            <button type="button" class="src-pill" data-src="threads">Threads</button>
+          </div>
+          <button type="button" class="btn-cta" id="btn-run-sim" style="padding:9px 18px; font-size:13px;">&#9654; Simulasikan Lead Masuk</button>
+        </div>
+
+        <!-- Visual 4-Column Interactive Flow Diagram -->
+        <div class="flow-diagram">
+          <div class="flow-node" id="node-1">
+            <div class="flow-step">01 / Sumber Traffic</div>
+            <h4 id="sim-src-name">Google Search Ads</h4>
+            <p id="sim-src-desc">Calon klien mencari "kitchen set bandung" dan mengklik iklan Arra.</p>
+            <div class="utm-code" id="sim-utm-url">arrainterior.id/?utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=kitchen_bandung</div>
+          </div>
+
+          <div class="flow-arrow" aria-hidden="true">&rarr;</div>
+
+          <div class="flow-node" id="node-2">
+            <div class="flow-step">02 / Website Hub (1 Pintu)</div>
+            <h4>Auto-Capture UTM</h4>
+            <p>Website membaca portofolio, estimasi harga, lalu script otomatis menangkap semua parameter UTM ke kolom tersembunyi tanpa diketahui user.</p>
+            <div class="utm-code" id="sim-utm-parsed">source: google | medium: cpc<br>campaign: kitchen_bandung</div>
+          </div>
+
+          <div class="flow-arrow" aria-hidden="true">&rarr;</div>
+
+          <div class="flow-node" id="node-3">
+            <div class="flow-step">03 / Form Filter Leads</div>
+            <h4>Kualifikasi Sebelum WA</h4>
+            <p>Mencegah chat iseng / tidak berkualitas. User mengisi data singkat (Nama, Proyek, Lokasi, Estimasi Budget) sebelum tombol WA terbuka.</p>
+            <div class="utm-code" id="sim-lead-card">Rina Wijaya | Kitchen Set 4m<br>Cibiru Bandung | Budget ~12 Jt</div>
+          </div>
+
+          <div class="flow-arrow" aria-hidden="true">&rarr;</div>
+
+          <div class="split-outputs">
+            <div class="flow-node wa-preview" id="node-4a" style="padding:11px 13px;">
+              <div class="flow-step" style="color:#6EE7B7;">04A / Redirect Instan ke WhatsApp</div>
+              <p id="sim-wa-msg" style="font-size:12px; color:#FFFFFF;">"Halo Arra Interior, saya Rina Wijaya di Cibiru Bandung. Ingin konsultasi Kitchen Set 4m (estimasi ~12 Jt). Mohon info jadwal survei."</p>
+            </div>
+            <div class="flow-node" id="node-4b" style="padding:11px 13px;">
+              <div class="flow-step">04B / Auto-Save ke Google Sheets</div>
+              <p style="font-size:12px;">Data lead + seluruh UTM masuk real-time ke database tim. Admin cukup update status: <strong>Survei &rarr; Closing &rarr; Omzet &rarr; Repeat/Referral</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Simulated Google Sheets CRM Table -->
+        <div class="sheets-preview-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+            <div>
+              <strong style="font-family:var(--font-display); font-size:13.5px; color:#FFFFFF;">Simulasi Live Database Google Sheets (Single Source of Truth)</strong>
+              <span style="font-size:12px; color:rgba(255,255,255,0.68); margin-left:8px;">Terlihat jelas channel mana dengan CPL terendah, closing terbesar, repeat order, &amp; referral.</span>
+            </div>
+            <span class="tag" style="background:rgba(255,167,43,0.16); border-color:var(--amber); color:#FFD28A;">Closed-Loop Sales Attribution</span>
+          </div>
+          <div class="sheets-table-wrap">
+            <table class="sheets-table">
+              <thead>
+                <tr>
+                  <th>Tanggal</th>
+                  <th>Nama Klien</th>
+                  <th>Kebutuhan &amp; Lokasi</th>
+                  <th>UTM Source</th>
+                  <th>Campaign</th>
+                  <th>Status Funnel</th>
+                  <th>Nilai Proyek / Ket.</th>
+                </tr>
+              </thead>
+              <tbody id="sheets-tbody">
+                <tr>
+                  <td>22 Des</td>
+                  <td>Bapak Hendra</td>
+                  <td>Kitchen Set L (Antapani)</td>
+                  <td><code>google / cpc</code></td>
+                  <td><code>kitchen_bandung</code></td>
+                  <td><span class="tag tag--green">Closing</span></td>
+                  <td>Rp14.500.000</td>
+                </tr>
+                <tr>
+                  <td>24 Des</td>
+                  <td>Kopi Senja (B2B)</td>
+                  <td>Interior Kafe 60m&sup2; (Cihapit)</td>
+                  <td><code>linkedin / organic</code></td>
+                  <td><code>case_study_cafe</code></td>
+                  <td><span class="tag tag--green">Closing + Referral</span></td>
+                  <td>Rp65.000.000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 13: ROADMAP 6 BULAN
+         ====================================================================== -->
+    <section class="slide slide--alt" data-phase="EKSEKUSI" data-title="Roadmap Implementasi 6 Bulan" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Rencana Kerja Terukur</p>
+            <h2 class="slide-h2">Roadmap 6 Bulan: Mengapa Optimasi Butuh 6 Bulan?</h2>
+            <p class="slide-sub">Kontrak 3 bulan sering berhenti tepat sebelum hasil SEO, Local Maps, dan data konversi iklan matang. Skema 6 bulan memastikan seluruh aset dibangun, diuji, dan di-<em>scale</em> berdasarkan data nyata.</p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="panel panel--accent">
+            <span class="tag tag--amber" style="margin-bottom:12px;">Bulan 1 - 2</span>
+            <h3 style="font-size:21px; margin-bottom:10px;">Fase Fondasi &amp; Peluncuran</h3>
+            <ul class="clean-list">
+              <li>Finalisasi <strong>Rebranding Logo</strong> &amp; Visual Brand Guideline.</li>
+              <li>Launching <strong>Website Resmi</strong> (domain sendiri) + halaman layanan utama.</li>
+              <li>Pemasangan <strong>UTM Tracking, Form-to-WA, &amp; Database Google Sheets</strong>.</li>
+              <li>Perbaikan 100% <strong>Google Maps</strong> + mulai SOP aktivasi review klien.</li>
+              <li>Revamp bio, highlights, dan ritme konten <strong>Instagram, LinkedIn, &amp; Threads</strong>.</li>
+              <li>Publikasi 4-8 artikel SEO lokal pertama + Image SEO.</li>
+            </ul>
+          </div>
+
+          <div class="panel panel--accent">
+            <span class="tag tag--amber" style="margin-bottom:12px;">Bulan 3 - 4</span>
+            <h3 style="font-size:21px; margin-bottom:10px;">Fase Akuisisi &amp; Validasi</h3>
+            <ul class="clean-list">
+              <li>Aktivasi <strong>Meta Ads</strong> (testing 3 variasi video winning: walkthrough, workshop, value stack).</li>
+              <li>Aktivasi <strong>Google Search Ads</strong> (eksploitasi <em>keyword gap</em> Bandung + <code>kitchen set bandung</code>).</li>
+              <li>Penambahan halaman khusus untuk produk konversi tinggi (Kitchen Set, Wardrobe, Komersial).</li>
+              <li>Evaluasi kualitas leads di <strong>Google Sheets</strong> bersama tim admin sales Bandung.</li>
+              <li>Peningkatan peringkat organik kata kunci <em>hyper-local</em> (Cibiru, Cileunyi, Jatinangor).</li>
+            </ul>
+          </div>
+
+          <div class="panel panel--accent">
+            <span class="tag tag--green" style="margin-bottom:12px;">Bulan 5 - 6</span>
+            <h3 style="font-size:21px; margin-bottom:10px;">Fase Optimasi &amp; Scaling</h3>
+            <ul class="clean-list">
+              <li>Analisis penuh <strong>Closed-Loop Attribution</strong> (channel mana yang paling tinggi <em>closing</em> &amp; omzetnya).</li>
+              <li>Memangkas iklan/kata kunci boros dan mengalihkan budget ke channel paling menguntungkan.</li>
+              <li>Membangun kampanye <strong>Retargeting</strong> dan mencari profil klien mirip pelanggan terbaik / <em>repeat order</em>.</li>
+              <li>Konsolidasi posisi halaman 1 Google Search, Google Images, dan Google Maps (30+ review).</li>
+              <li>Review laporan menyeluruh 6 bulan sebagai dasar ekspansi fase berikutnya.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:20px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px;">
+          <span style="font-size:14px;"><strong>Prinsip Kerja Berbasis Data:</strong> Setiap akhir bulan dilakukan sesi evaluasi bersama <em>owner</em> menggunakan data riil dari Google Sheets, Google Search Console, dan dashboard iklan.</span>
+          <span class="tag">Monthly Performance Review</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 14: PEMBAGIAN PERAN & KPI (TRANSPARANSI SLA)
+         ====================================================================== -->
+    <section class="slide" data-phase="EKSEKUSI" data-title="Pembagian Peran, Alur Remote & KPI" data-dark="false">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Kejelasan Kerja Sama</p>
+            <h2 class="slide-h2">Pembagian Peran, Alur Kerja Remote &amp; KPI Terukur</h2>
+            <p class="slide-sub">Agar operasional antara tim digital marketing (remote) dan tim workshop/sales di Bandung berjalan mulus tanpa tumpang tindih tanggung jawab.</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel panel--accent">
+            <div class="panel-title">
+              <span>Tanggung Jawab Digital Marketing (Remote)</span>
+              <span class="tag tag--amber">Fokus: Qualified Leads</span>
+            </div>
+            <ul class="clean-list">
+              <li><strong>Strategi &amp; Eksekusi Menyeluruh:</strong> Rebranding guideline, website, SEO, Local Maps, distribusi konten (Blog, IG, LinkedIn, Threads), serta pengelolaan Meta Ads &amp; Google Search Ads.</li>
+              <li><strong>Sistem Tracking &amp; Filter:</strong> Membangun dan menjaga alur UTM &rarr; Form-to-WA &rarr; Google Sheets agar tidak ada data lead yang hilang.</li>
+              <li><strong>Kualitas Leads:</strong> Menyaring agar calon klien yang masuk ke WhatsApp sudah sesuai area (Bandung/Jabar), kebutuhan proyek, dan ekspektasi budget.</li>
+              <li><strong>Dukungan Sales Enablement:</strong> Membantu menyusun template balasan cepat WA &amp; evaluasi data funnel jika ditemukan kendala konversi.</li>
+            </ul>
+          </div>
+
+          <div class="panel" style="border-top:3px solid var(--navy);">
+            <div class="panel-title">
+              <span>Tanggung Jawab Tim Internal Arra (Bandung)</span>
+              <span class="tag">Fokus: Dokumentasi &amp; Closing</span>
+            </div>
+            <ul class="clean-list">
+              <li><strong>Suplai Bahan Mentah Lapangan:</strong> Mengambil foto &amp; video singkat (pakai HP sudah cukup sesuai arahan) saat survei, proses di workshop Cibiru, dan hasil jadi, lalu kirim ke Google Drive.</li>
+              <li><strong>Kecepatan Respon Admin WA:</strong> Menjawab chat <em>qualified leads</em> yang masuk dengan cepat dan ramah.</li>
+              <li><strong>Survei, RAB &amp; Closing:</strong> Menjalankan survei lokasi, penyusunan penawaran harga, produksi, hingga serah terima &amp; permintaan review Google Maps.</li>
+              <li><strong>Update Status di Google Sheets:</strong> Mengisi status akhir tiap lead (Survei / Closing / Nilai Proyek / Repeat Order) agar data optimasi akurat.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid-4" style="margin-top:20px;">
+          <div class="panel--tint">
+            <small style="font-family:var(--font-display); font-size:11px; text-transform:uppercase; color:var(--muted);">KPI 01</small>
+            <strong style="display:block; font-family:var(--font-display); font-size:15px; color:var(--navy); margin-top:4px;">Qualified Leads / Bulan</strong>
+            <span style="font-size:12.5px; color:var(--muted);">Jumlah prospek terverifikasi yang lolos form kualifikasi ke WA.</span>
+          </div>
+          <div class="panel--tint">
+            <small style="font-family:var(--font-display); font-size:11px; text-transform:uppercase; color:var(--muted);">KPI 02</small>
+            <strong style="display:block; font-family:var(--font-display); font-size:15px; color:var(--navy); margin-top:4px;">Efisiensi Biaya (CPL)</strong>
+            <span style="font-size:12.5px; color:var(--muted);">Biaya per qualified lead dari Meta Ads &amp; Google Search Ads.</span>
+          </div>
+          <div class="panel--tint">
+            <small style="font-family:var(--font-display); font-size:11px; text-transform:uppercase; color:var(--muted);">KPI 03</small>
+            <strong style="display:block; font-family:var(--font-display); font-size:15px; color:var(--navy); margin-top:4px;">Pertumbuhan Organik</strong>
+            <span style="font-size:12.5px; color:var(--muted);">Ranking SEO Bandung, review Google Maps, &amp; jangkauan konten.</span>
+          </div>
+          <div class="panel--tint">
+            <small style="font-family:var(--font-display); font-size:11px; text-transform:uppercase; color:var(--muted);">KPI 04</small>
+            <strong style="display:block; font-family:var(--font-display); font-size:15px; color:var(--navy); margin-top:4px;">Visibilitas Funnel</strong>
+            <span style="font-size:12.5px; color:var(--muted);">100% leads tercatat otomatis di Google Sheets beserta asal UTM.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SLIDE 15: SKEMA KERJA SAMA & LANGKAH BERIKUTNYA
+         ====================================================================== -->
+    <section class="slide slide--dark" data-phase="NEXT STEPS" data-title="Skema Kerja Sama & Langkah Kick-Off" data-dark="true">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div>
+            <p class="eyebrow">Langkah Selanjutnya</p>
+            <h2 class="slide-h2">Siap Memulai Transformasi Digital Arra Interior Furniture?</h2>
+            <p class="slide-sub">Seluruh riset, audit, arsitektur sistem, hingga prototype awal website sudah siap dieksekusi begitu kerja sama disepakati.</p>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:24px;">
+          <div class="panel--dark" style="border-left:4px solid var(--amber);">
+            <div class="panel-title">Struktur Kerja Sama Transparan</div>
+            <ul class="clean-list" style="color:rgba(255,255,255,0.85);">
+              <li><strong>Durasi Kontrak:</strong> Komitmen <strong>6 Bulan</strong> (Fixed Monthly Retainer) agar seluruh optimasi organik, iklan, dan data sales benar-benar terlihat dampaknya.</li>
+              <li><strong>Pemisahan Budget:</strong> Biaya jasa pengelolaan (<em>management fee</em>) terpisah dari saldo iklan (<em>ad spend</em> Meta/Google Ads) serta biaya domain/hosting yang dibayarkan langsung oleh perusahaan.</li>
+              <li><strong>Aset 100% Milik Arra:</strong> Domain, website, akun iklan, Google Maps, media sosial, dan database Google Sheets sepenuhnya atas nama Arra Interior Furniture.</li>
+              <li><strong>Laporan Berkala:</strong> Update progres mingguan &amp; laporan evaluasi bulanan berbasis data Google Sheets.</li>
+            </ul>
+          </div>
+
+          <div class="panel--dark">
+            <div class="panel-title">Checklist Kick-Off Minggu Pertama</div>
+            <ul class="clean-list" style="color:rgba(255,255,255,0.85);">
+              <li><strong>Hari 1-2:</strong> Finalisasi kontrak 6 bulan &amp; penyerahan akses aset (Google Maps, IG, domain/hosting, folder foto proyek lama).</li>
+              <li><strong>Hari 3-4:</strong> Persetujuan final arah Rebranding Logo, Visual Guideline, dan teks penawaran (USP, garansi, estimasi harga).</li>
+              <li><strong>Hari 5-7:</strong> Deployment Website resmi + aktivasi sistem <strong>UTM Tracking &rarr; Form-to-WA &rarr; Google Sheets</strong> serta pembaruan penuh Google Maps &amp; Instagram.</li>
+              <li><strong>Minggu 2:</strong> Briefing ringan pengambilan video/foto HP untuk tim workshop Bandung &amp; mulai publikasi konten pilar pertama.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; padding-top:18px; border-top:1px solid var(--border-dark);">
+          <div>
+            <strong style="font-family:var(--font-display); font-size:18px; color:#FFFFFF; display:block;">Terima Kasih &mdash; Mari Diskusikan Detail Implementasinya</strong>
+            <span style="font-size:13.5px; color:rgba(255,255,255,0.68);">Arra Interior Furniture Digital Growth Strategy &middot; Bandung &amp; Jawa Barat</span>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="https://febrianinspiring.github.io/arra-interior-furniture/" target="_blank" rel="noopener noreferrer" class="btn-cta">Lihat Prototype Website &nearr;</a>
+            <button type="button" class="chrome-btn" id="btn-back-sim" style="height:44px; padding:0 16px;">Buka Ulang Simulator Growth</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BOTTOM CHROME -->
+  <footer class="deck-chrome-bottom">
+    <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+    <div class="nav-hint">Gunakan tombol panah <strong>&larr; / &rarr;</strong> untuk berpindah slide &middot; <strong>G</strong> Daftar Slide &middot; <strong>F</strong> Layar Penuh</div>
+    <div class="nav-controls">
+      <button type="button" class="nav-btn" id="btn-prev" disabled>&larr; Sebelumnya</button>
+      <button type="button" class="nav-btn nav-btn--primary" id="btn-next">Berikutnya &rarr;</button>
+    </div>
+  </footer>
+
+  <!-- SLIDE OVERVIEW MODAL -->
+  <div class="modal-backdrop" id="overview-modal" aria-hidden="true">
+    <button type="button" class="modal-close" id="close-overview" aria-label="Tutup daftar slide">&times;</button>
+    <div class="overview-box">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <div>
+          <p class="eyebrow" style="color:#FFD28A; margin-bottom:4px;">Navigasi Cepat</p>
+          <h3 style="color:#FFFFFF; font-size:22px;">Daftar Semua Slide Presentasi (15 Slide)</h3>
+        </div>
+      </div>
+      <div class="overview-grid" id="overview-grid"></div>
+    </div>
+  </div>
+
+  <!-- IMAGE LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="lightbox-modal" aria-hidden="true">
+    <button type="button" class="modal-close" id="close-lightbox" aria-label="Tutup preview gambar">&times;</button>
+    <div class="lightbox-box">
+      <img id="lightbox-img" src="" alt="Preview bukti audit">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      const total = slides.length;
+      let current = 0;
+
+      const phasePill = document.getElementById('phase-pill');
+      const counterEl = document.getElementById('slide-counter');
+      const progressFill = document.getElementById('progress-fill');
+      const btnPrev = document.getElementById('btn-prev');
+      const btnNext = document.getElementById('btn-next');
+      const overviewModal = document.getElementById('overview-modal');
+      const overviewGrid = document.getElementById('overview-grid');
+      const lightboxModal = document.getElementById('lightbox-modal');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCap = document.getElementById('lightbox-caption');
+
+      // Build overview grid
+      slides.forEach((slide, idx) => {
+        const item = document.createElement('button');
+        item.type = 'button';
+        item.className = 'overview-item';
+        item.innerHTML = `<small>${String(idx + 1).padStart(2, '0')} &middot; ${slide.dataset.phase}</small><strong>${slide.dataset.title}</strong>`;
+        item.addEventListener('click', () => {
+          goTo(idx);
+          closeOverview();
+        });
+        overviewGrid.appendChild(item);
+      });
+
+      const overviewItems = Array.from(overviewGrid.querySelectorAll('.overview-item'));
+
+      function goTo(index) {
+        if (index < 0 || index >= total) return;
+        slides[current].classList.remove('is-active');
+        current = index;
+        slides[current].classList.add('is-active');
+        slides[current].scrollTop = 0;
+
+        const isDark = slides[current].dataset.dark === 'true';
+        document.body.classList.toggle('is-dark-slide', isDark);
+
+        phasePill.textContent = slides[current].dataset.phase;
+        counterEl.textContent = `${String(current + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+        progressFill.style.width = `${((current + 1) / total) * 100}%`;
+
+        btnPrev.disabled = current === 0;
+        btnNext.disabled = current === total - 1;
+
+        overviewItems.forEach((el, i) => el.classList.toggle('is-current', i === current));
+      }
+
+      btnPrev.addEventListener('click', () => goTo(current - 1));
+      btnNext.addEventListener('click', () => goTo(current + 1));
+      document.getElementById('btn-start-deck').addEventListener('click', () => goTo(1));
+      document.getElementById('btn-back-sim').addEventListener('click', () => goTo(11));
+
+      // Funnel cards jump
+      document.querySelectorAll('.funnel-card[data-goto]').forEach((card) => {
+        card.addEventListener('click', () => goTo(parseInt(card.dataset.goto, 10)));
+      });
+
+      // Overview Modal
+      function openOverview() {
+        overviewModal.classList.add('is-open');
+        overviewModal.setAttribute('aria-hidden', 'false');
+      }
+      function closeOverview() {
+        overviewModal.classList.remove('is-open');
+        overviewModal.setAttribute('aria-hidden', 'true');
+      }
+      document.getElementById('btn-overview').addEventListener('click', openOverview);
+      document.getElementById('close-overview').addEventListener('click', closeOverview);
+      overviewModal.addEventListener('click', (e) => {
+        if (e.target === overviewModal) closeOverview();
+      });
+
+      // Lightbox Modal
+      function openLightbox(src, caption) {
+        lightboxImg.src = src;
+        lightboxCap.textContent = caption;
+        lightboxModal.classList.add('is-open');
+        lightboxModal.setAttribute('aria-hidden', 'false');
+      }
+      function closeLightbox() {
+        lightboxModal.classList.remove('is-open');
+        lightboxModal.setAttribute('aria-hidden', 'true');
+      }
+      document.querySelectorAll('.shot-card[data-zoom]').forEach((card) => {
+        card.addEventListener('click', () => openLightbox(card.dataset.zoom, card.dataset.caption));
+      });
+      document.getElementById('close-lightbox').addEventListener('click', closeLightbox);
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+
+      // Fullscreen toggle
+      document.getElementById('btn-fullscreen').addEventListener('click', () => {
+        if (!document.fullscreenElement) {
+          document.documentElement.requestFullscreen?.().catch(() => {});
+        } else {
+          document.exitFullscreen?.().catch(() => {});
+        }
+      });
+
+      // Keyboard navigation
+      document.addEventListener('keydown', (e) => {
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+        if (e.key === 'Escape') {
+          closeOverview();
+          closeLightbox();
+          return;
+        }
+        if (overviewModal.classList.contains('is-open') || lightboxModal.classList.contains('is-open')) return;
+
+        if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+          e.preventDefault();
+          goTo(current + 1);
+        } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+          e.preventDefault();
+          goTo(current - 1);
+        } else if (e.key.toLowerCase() === 'g') {
+          openOverview();
+        } else if (e.key.toLowerCase() === 'f') {
+          document.getElementById('btn-fullscreen').click();
+        }
+      });
+
+      // Touch swipe navigation
+      let touchStartX = 0;
+      document.getElementById('deck-stage').addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].clientX;
+      }, { passive: true });
+      document.getElementById('deck-stage').addEventListener('touchend', (e) => {
+        const diff = touchStartX - e.changedTouches[0].clientX;
+        if (Math.abs(diff) > 60) {
+          if (diff > 0) goTo(current + 1);
+          else goTo(current - 1);
+        }
+      }, { passive: true });
+
+      // ======================================================================
+      // SLIDE 7: KEYWORD EXPLORER TABS
+      // ======================================================================
+      const kwBtns = document.querySelectorAll('[data-tab]');
+      kwBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          kwBtns.forEach((b) => b.classList.remove('is-active'));
+          document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          document.getElementById(btn.dataset.tab).classList.add('is-active');
+        });
+      });
+
+      // ======================================================================
+      // SLIDE 9: CONTENT REPURPOSING ENGINE
+      // ======================================================================
+      const pillars = [
+        {
+          title: 'Material Kitchen Set & Ketahanan Iklim Bandung',
+          desc: 'Menjawab ketakutan terbesar calon pembeli custom furniture agar tidak tertipu bahan serbuk kayu tipis yang cepat lapuk dan berjamur di udara lembap Bandung.',
+          blog: ['Plywood, Blockboard, atau PVC: Mana Material Kitchen Set Terbaik untuk Iklim Lembap Bandung?', 'Artikel 1.200 kata teroptimasi SEO + foto detail material untuk Google Images.'],
+          li: ['Kenapa Pemilihan Material Interior yang Salah Membengkakkan Biaya Maintenance Kantor & Kafe?', 'Sudut pandang B2B & efisiensi aset jangka panjang untuk pemilik usaha / HR.'],
+          ig: ['Carousel: "3 Bahan Kitchen Set & Mana yang Anti Rayap" + Reels: Tes Ketuk Multiplek 18mm di Workshop', 'Visual rapi untuk di-save + video otentik workshop Cibiru untuk jangkauan luas.'],
+          th: ['Utas: "Banyak yang rugi jutaan bikin kitchen set karena salah pilih bahan di bawah sink. Ini bedanya..."', '4-5 utas santai + foto sampel bahan untuk memancing balasan diskusi.']
+        },
+        {
+          title: 'Transparansi Harga Per Meter & Cara Baca RAB',
+          desc: 'Menghilangkan ketakutan biaya tersembunyi sekaligus menyaring calon klien yang sudah memahami nilai kualitas custom furniture.',
+          blog: ['Estimasi Harga Kitchen Set Per Meter Lari di Bandung 2026 & Cara Membaca RAB Tanpa Biaya Siluman', 'Menangkap pencari commercial intent siap survei + CTA kalkulasi ke WA.'],
+          li: ['Value Engineering Fit-Out Komersial: Menekan Budget Proyek Tanpa Mengorbankan Kualitas Material', 'PDF Carousel 7 slide untuk founder kafe, klinik, dan perkantoran di Bandung.'],
+          ig: ['Carousel: "Breakdown Budget Kitchen Set L-Shape" + Reels: "Budget Segini Dapet Kitchen Set Berapa Meter?"', 'Hook harga yang paling memicu komentar tanya estimasi & klik profil.'],
+          th: ['Utas: "Checklist 5 hal wajib ditanyakan sebelum transfer DP ke vendor custom furniture"', 'Relatable, mudah di-repost pemilik rumah baru di Bandung & Jatinangor.']
+        },
+        {
+          title: 'Solusi Ruang Sempit & Ergonomi Hunian Compact',
+          desc: 'Menyasar rumah minimalis modern, apartemen, dan kos eksklusif di Bandung Timur dan Jatinangor yang butuh pemanfaatan ruang presisi.',
+          blog: ['Panduan Ukuran Ideal Walk-In Closet & Kitchen Set Bentuk I/L untuk Rumah Minimalis', 'Artikel evergreen yang terus mendatangkan trafik organik dan Image SEO.'],
+          li: ['Smart Space Planning untuk Ruang Kerja & Kos Produktif: Dampak Tata Ruang ke Kenyamanan Pengguna', 'Membuka peluang proyek B2B dari pemilik properti kos dan kantor kecil.'],
+          ig: ['Carousel: "3 Ide Wardrobe Kamar 2x3m agar Tetap Lega" + Reels: Before-After Sudut Bawah Tangga', 'Transformasi visual yang kuat untuk meningkatkan follower dan DM konsultasi.'],
+          th: ['Utas: "Mitos rumah kecil gak boleh pakai furniture besar. Faktanya 1 lemari built-in justru bikin lega"', 'Konten opini ringan yang mudah memicu pro-kontra sehat di kolom balasan.']
+        },
+        {
+          title: 'Studi Kasus Proyek Nyata (Social Proof Lokal)',
+          desc: 'Membuktikan langsung kerapian hasil kerja, ketepatan timeline, dan kualitas pemasangan tim Arra Interior Furniture di Bandung.',
+          blog: ['Studi Kasus Proyek: Custom Backdrop TV & Kitchen Set di Bandung dari Survei hingga Serah Terima', 'Dilengkapi foto before-3D-after untuk memperkuat kredibilitas saat klien riset di Google.'],
+          li: ['Studi Kasus Fit-Out Kafe / Ruang Kerja Bandung: Tantangan Timeline, Alur Kerja Tim, & Hasil Akhir', 'Format studi kasus B2B paling efektif untuk mendatangkan proyek bernilai besar.'],
+          ig: ['Carousel: "Before -> 3D Render -> Hasil Jadi" + Reels: Room Tour Suara Asli Engsel Soft-Close', 'Menjual pengalaman ruang nyata + sebut nama area proyek Bandung.'],
+          th: ['Utas: "Behind the scenes pengerjaan 3 minggu di Bandung: dari tembok kosong sampai serah terima"', 'Cerita proses jujur dari lapangan yang membangun rasa percaya tanpa hard-selling.']
+        }
+      ];
+
+      function renderPillar(idx) {
+        const p = pillars[idx];
+        document.getElementById('hub-pillar-title').textContent = p.title;
+        document.getElementById('hub-pillar-desc').textContent = p.desc;
+        document.getElementById('out-blog-title').textContent = p.blog[0];
+        document.getElementById('out-blog-note').textContent = p.blog[1];
+        document.getElementById('out-li-title').textContent = p.li[0];
+        document.getElementById('out-li-note').textContent = p.li[1];
+        document.getElementById('out-ig-title').textContent = p.ig[0];
+        document.getElementById('out-ig-note').textContent = p.ig[1];
+        document.getElementById('out-th-title').textContent = p.th[0];
+        document.getElementById('out-th-note').textContent = p.th[1];
+      }
+
+      const pillarBtns = document.querySelectorAll('#pillar-tabs .tab-btn');
+      pillarBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          pillarBtns.forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          renderPillar(parseInt(btn.dataset.pillar, 10));
+        });
+      });
+      renderPillar(0);
+
+      // ======================================================================
+      // SLIDE 12: INTERACTIVE GROWTH MARKETING FLOW SIMULATOR
+      // ======================================================================
+      const simScenarios = {
+        google_ads: {
+          name: 'Google Search Ads',
+          desc: 'Calon klien mengetik "kitchen set bandung" di Google dan mengklik iklan Arra.',
+          url: 'arrainterior.id/kitchen-set?utm_source=google&utm_medium=cpc&utm_campaign=kitchen_bandung',
+          parsed: 'source: google | medium: cpc\ncampaign: kitchen_bandung',
+          lead: 'Rina Wijaya | Kitchen Set 4m\nCibiru, Bandung | Est. Rp12 Jt',
+          wa: '"Halo Arra Interior, saya Rina Wijaya di Cibiru Bandung. Ingin konsultasi Kitchen Set 4m (est. ~12 Jt). Mohon info jadwal survei."',
+          row: ['Hari ini', 'Rina Wijaya', 'Kitchen Set 4m (Cibiru)', 'google / cpc', 'kitchen_bandung', 'Qualified Lead', 'Est. Rp12.000.000']
+        },
+        meta_ads: {
+          name: 'Meta Ads (IG / FB)',
+          desc: 'Pemilik rumah di Bandung Timur melihat video workshop Multiplek 18mm dan klik CTA.',
+          url: 'arrainterior.id/?utm_source=meta&utm_medium=paid_video&utm_campaign=workshop_18mm',
+          parsed: 'source: meta | medium: paid_video\ncampaign: workshop_18mm',
+          lead: 'Dimas Pratama | Wardrobe & Kamar Set\nCileunyi, Bandung | Est. Rp16 Jt',
+          wa: '"Halo Arra Interior, saya Dimas di Cileunyi. Lihat video workshop Arra, mau konsultasi pembuatan Wardrobe & Kamar Set (est. ~16 Jt)."',
+          row: ['Hari ini', 'Dimas Pratama', 'Wardrobe & Kamar (Cileunyi)', 'meta / paid_video', 'workshop_18mm', 'Qualified Lead', 'Est. Rp16.000.000']
+        },
+        seo_blog: {
+          name: 'SEO Artikel Website',
+          desc: 'Pembaca menemukan artikel perbandingan Plywood vs PVC di halaman 1 Google.',
+          url: 'arrainterior.id/blog/plywood-vs-pvc?utm_source=google&utm_medium=organic&utm_campaign=seo_artikel',
+          parsed: 'source: google | medium: organic\ncampaign: seo_artikel',
+          lead: 'Ibu Nadia | Kitchen Set Anti Lembap\nDago, Bandung | Est. Rp22 Jt',
+          wa: '"Halo Arra, saya Nadia di Dago. Habis baca artikel bahan kitchen set di website, ingin jadwalkan survei untuk dapur rumah kami."',
+          row: ['Hari ini', 'Ibu Nadia', 'Kitchen Set PVC (Dago)', 'google / organic', 'seo_artikel', 'Qualified Lead', 'Est. Rp22.000.000']
+        },
+        google_maps: {
+          name: 'Google Maps (Local SEO)',
+          desc: 'Warga sekitar mencari "workshop interior terdekat" dan mengklik tombol website di Maps.',
+          url: 'arrainterior.id/?utm_source=gbp&utm_medium=local_maps&utm_campaign=maps_cibiru',
+          parsed: 'source: gbp | medium: local_maps\ncampaign: maps_cibiru',
+          lead: 'Pak Agung | Renovasi Pantry & Backdrop\nUjungberung | Est. Rp15 Jt',
+          wa: '"Halo Arra Interior, saya Agung di Ujungberung. Dapat info dari Google Maps, ingin konsultasi Pantry & Backdrop TV dekat Cibiru."',
+          row: ['Hari ini', 'Pak Agung', 'Pantry & Backdrop (Ujungberung)', 'gbp / local_maps', 'maps_cibiru', 'Qualified Lead', 'Est. Rp15.000.000']
+        },
+        instagram: {
+          name: 'Instagram Organik',
+          desc: 'Audiens menonton Reels room tour Jatinangor dan mengklik link di bio Instagram.',
+          url: 'arrainterior.id/?utm_source=instagram&utm_medium=bio_reels&utm_campaign=reels_jatinangor',
+          parsed: 'source: instagram | medium: bio_reels\ncampaign: reels_jatinangor',
+          lead: 'Siti Rahma | Custom Furniture Kos 6 Kamar\nJatinangor | Est. Rp38 Jt',
+          wa: '"Halo Arra, saya Siti di Jatinangor. Lihat Reels IG Arra, ingin tanya estimasi paket meja & lemari untuk 6 kamar kos."',
+          row: ['Hari ini', 'Siti Rahma', 'Furniture 6 Kamar (Jatinangor)', 'instagram / organic', 'reels_jatinangor', 'Qualified Lead', 'Est. Rp38.000.000']
+        },
+        linkedin: {
+          name: 'LinkedIn B2B',
+          desc: 'Founder perusahaan membaca studi kasus fit-out kantor di LinkedIn lalu klik tautan.',
+          url: 'arrainterior.id/?utm_source=linkedin&utm_medium=case_study&utm_campaign=b2b_office',
+          parsed: 'source: linkedin | medium: case_study\ncampaign: b2b_office',
+          lead: 'Andi Kusuma | Interior Ruang Meeting\nBuah Batu, Bandung | Est. Rp45 Jt',
+          wa: '"Halo tim Arra Interior, saya Andi dari PT Karya Digital Bandung. Tertarik diskusi fit-out ruang kerja & meeting room kami."',
+          row: ['Hari ini', 'Andi Kusuma', 'Office Fit-Out (Buah Batu)', 'linkedin / organic', 'b2b_office', 'Qualified Lead', 'Est. Rp45.000.000']
+        },
+        threads: {
+          name: 'Threads Utas',
+          desc: 'Pembaca utas checklist sebelum DP custom furniture mengklik link konsultasi.',
+          url: 'arrainterior.id/?utm_source=threads&utm_medium=utas&utm_campaign=checklist_dp',
+          parsed: 'source: threads | medium: utas\ncampaign: checklist_dp',
+          lead: 'Fajar Nugroho | Lemari Bawah Tangga\nRancaekek | Est. Rp9 Jt',
+          wa: '"Halo Arra, saya Fajar di Rancaekek. Baca utas Arra di Threads, mau tanya estimasi lemari bawah tangga custom."',
+          row: ['Hari ini', 'Fajar Nugroho', 'Lemari Bawah Tangga (Rancaekek)', 'threads / organic', 'checklist_dp', 'Qualified Lead', 'Est. Rp9.000.000']
+        }
+      };
+
+      let activeSrc = 'google_ads';
+      const srcPills = document.querySelectorAll('#sim-sources .src-pill');
+      const flowNodes = [
+        document.getElementById('node-1'),
+        document.getElementById('node-2'),
+        document.getElementById('node-3'),
+        document.getElementById('node-4a'),
+        document.getElementById('node-4b')
+      ];
+      const sheetsTbody = document.getElementById('sheets-tbody');
+
+      function loadScenario(key) {
+        activeSrc = key;
+        const sc = simScenarios[key];
+        document.getElementById('sim-src-name').textContent = sc.name;
+        document.getElementById('sim-src-desc').textContent = sc.desc;
+        document.getElementById('sim-utm-url').textContent = sc.url;
+        document.getElementById('sim-utm-parsed').innerHTML = sc.parsed.replace('\n', '<br>');
+        document.getElementById('sim-lead-card').innerHTML = sc.lead.replace('\n', '<br>');
+        document.getElementById('sim-wa-msg').textContent = sc.wa;
+      }
+
+      srcPills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          srcPills.forEach((p) => p.classList.remove('is-active'));
+          pill.classList.add('is-active');
+          loadScenario(pill.dataset.src);
+        });
+      });
+
+      let simTimers = [];
+      document.getElementById('btn-run-sim').addEventListener('click', () => {
+        simTimers.forEach((t) => clearTimeout(t));
+        simTimers = [];
+        flowNodes.forEach((n) => n.classList.remove('is-pulse'));
+
+        const sc = simScenarios[activeSrc];
+        const sequence = [
+          [0, 0],
+          [1, 320],
+          [2, 640],
+          [3, 960],
+          [4, 960]
+        ];
+
+        sequence.forEach(([nodeIdx, delay]) => {
+          simTimers.push(setTimeout(() => {
+            flowNodes[nodeIdx].classList.add('is-pulse');
+          }, delay));
+        });
+
+        simTimers.push(setTimeout(() => {
+          // Remove previous simulated new highlight
+          sheetsTbody.querySelectorAll('tr.is-new').forEach((r) => r.classList.remove('is-new'));
+          const tr = document.createElement('tr');
+          tr.className = 'is-new';
+          tr.innerHTML = `
+            <td>${sc.row[0]}</td>
+            <td><strong>${sc.row[1]}</strong></td>
+            <td>${sc.row[2]}</td>
+            <td><code>${sc.row[3]}</code></td>
+            <td><code>${sc.row[4]}</code></td>
+            <td><span class="tag tag--amber">${sc.row[5]}</span></td>
+            <td>${sc.row[6]}</td>
+          `;
+          sheetsTbody.prepend(tr);
+          // Keep max 3 rows clean so slide never clips on desktop
+          while (sheetsTbody.children.length > 3) {
+            sheetsTbody.removeChild(sheetsTbody.lastElementChild);
+          }
+        }, 1050));
+
+        simTimers.push(setTimeout(() => {
+          flowNodes.forEach((n) => n.classList.remove('is-pulse'));
+        }, 2300));
+      });
+
+      loadScenario('google_ads');
+      goTo(0);
+    })();
+  </script>
+</body>
+</html>
